@@ -12,6 +12,9 @@ const errors = [];
 const requiredFiles = [
   'index.html',
   'about/index.html',
+  'about/resume/index.html',
+  'Shawn-Weekly-Resume.pdf',
+  'resume.json',
   'blog/index.html',
   'blog/rss.xml',
   'research/timeline/index.html',

@@ -62,6 +62,9 @@ jobs:
             "_site/.nojekyll" \
             "_site/index.html" \
             "_site/about/index.html" \
+            "_site/about/resume/index.html" \
+            "_site/Shawn-Weekly-Resume.pdf" \
+            "_site/resume.json" \
             "_site/blog/index.html" \
             "_site/blog/rss.xml" \
             "_site/research/timeline/index.html" \
