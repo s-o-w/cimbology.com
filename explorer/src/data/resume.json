@@ -1,0 +1,307 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "meta": {
+    "lastUpdated": "2026-12-20",
+    "canonical": "https://cimbology.com/resume.json",
+    "pdfUrl": "https://cimbology.com/Shawn-Weekly-Resume.pdf",
+    "webUrl": "https://cimbology.com/about/resume/",
+    "disclaimer": "Open-source tooling and independent research published on cimbology.com represent Shawn Weekly's own views and personal work."
+  },
+  "basics": {
+    "name": "Shawn Weekly",
+    "label": "Head of Applied AI/ML | Principal Solution Architect & Independent IEC CIM Researcher",
+    "url": "https://cimbology.com",
+    "location": {
+      "city": "Greater Birmingham",
+      "region": "Alabama",
+      "countryCode": "US"
+    },
+    "summary": "Technology leader, Principal Solution Architect, and independent researcher with over 20 years of experience spanning electrical utility design systems, enterprise software architecture, IEC CIM (IEC 61970 and IEC 61968) knowledge graphs, and applied AI/ML. Focused on bridging engineering domain rigor with graph-grounded AI, intelligent automation, and open semantic data standards.",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "shawn-o-weekly",
+        "url": "https://www.linkedin.com/in/shawn-o-weekly"
+      },
+      {
+        "network": "GitHub",
+        "username": "s-o-w",
+        "url": "https://github.com/s-o-w"
+      },
+      {
+        "network": "Research Site",
+        "username": "cimbology.com",
+        "url": "https://cimbology.com"
+      }
+    ]
+  },
+  "independentResearch": [
+    {
+      "name": "dotTC57 (Open-Source .NET IEC CIM100 Library & OWL 2 Generator)",
+      "period": "2023 - Present",
+      "url": "https://github.com/s-o-w/dotTC57",
+      "siteUrl": "/research/dottc57/",
+      "summary": "MIT-licensed .NET implementation of the IEC TC57 Common Information Model (1,414 top-level IEC 61970 and IEC 61968 types across 77 packages) with a .NET 10 reflection-based OWL 2, RDF/XML, JSON-LD 1.1, and cim-model.json metadata generator."
+    },
+    {
+      "name": "cimbology.com & Hosted CIM100 Explorer",
+      "period": "2025 - Present",
+      "url": "https://cimbology.com/cim/",
+      "siteUrl": "/cim/",
+      "summary": "Public research hub and static ontology explorer publishing all 1,414 IEC CIM100 types with Normative/Informative package tiers, inheritance diagrams, SPARQL 1.1 cookbooks, and direct Turtle/OWL/JSON-LD downloads."
+    },
+    {
+      "name": "ask-cim Open-Source Agent Skill & CIM-Bench v1",
+      "period": "2026",
+      "url": "https://cimbology.com/research/ask-cim/",
+      "siteUrl": "/research/cim-bench/",
+      "summary": "Zero-dependency IEC CIM100 grounding skill for AI coding agents backed by dotTC57's cim-model.json, paired with a deterministic 120-question benchmark showing 100.0% grounded accuracy vs. 87.50% (Fast LLM) and 91.67% (Frontier LLM) ungrounded."
+    },
+    {
+      "name": "CIMBOLOGY GraphRAG Research (PE Exam Benchmark)",
+      "period": "2024 - 2025",
+      "url": "https://cimbology.com/research/cimbology-graphrag/",
+      "siteUrl": "/research/cimbology-graphrag/",
+      "summary": "Empirical 66-question Power Systems PE exam evaluation comparing Baseline LLM (77.27%), Naive RAG (53.03%), Advanced RAG (83.33%), and CIM-anchored GraphRAG (84.85% with full traceability)."
+    }
+  ],
+  "work": [
+    {
+      "name": "Spatial Business Systems (SBS)",
+      "position": "Head of Applied AI/ML",
+      "location": "United States",
+      "startDate": "Jan 2026",
+      "endDate": "Present",
+      "includeInPdf": true,
+      "summary": "Leading applied AI/ML strategy, intelligent automation, scalable cloud AI architecture, and enterprise AI governance for utility and infrastructure engineering software.",
+      "highlights": [
+        "Define AI/ML product vision and roadmap delivering measurable engineering value across utility and infrastructure sectors.",
+        "Scale LLM-powered intelligent automation and automated standards extraction to streamline mission-critical design workflows.",
+        "Oversee AI cloud infrastructure evolution and shape enterprise AI governance across product, engineering, and customer success teams."
+      ]
+    },
+    {
+      "name": "Independent Technical Advisory",
+      "position": "Principal Solution Architect",
+      "location": "Greater Birmingham, AL",
+      "startDate": "Dec 2025",
+      "endDate": "Jan 2026",
+      "includeInPdf": true,
+      "summary": "Provided independent architectural strategy for utility and engineering organizations on AI readiness, RAG systems, IEC 61970 CIM knowledge graphs, and citizen-developer DevOps governance.",
+      "highlights": [
+        "Advised engineering teams on secure LLM/RAG architectures grounded in technical documentation and IEC CIM ontologies.",
+        "Designed DevOps pipelines and governance standards enabling engineering teams to build internal tooling safely."
+      ]
+    },
+    {
+      "name": "WSP in the U.S.",
+      "position": "Vice President, Digital Solutions (Power & Energy)",
+      "location": "Greater Birmingham, AL",
+      "startDate": "Jun 2025",
+      "endDate": "Jan 2026",
+      "includeInPdf": true,
+      "summary": "Guided digital technology strategy across Power & Energy (System Studies, Thermal, and Hydro Generation) and led US Azure Cloud AI/ML architecture and governance.",
+      "highlights": [
+        "Championed enterprise AI, LLM, and Knowledge Graph adoption across engineering business units.",
+        "Led US Azure Cloud AI/ML architecture and governance (Azure OpenAI, ML Studio) and drove generative AI product development."
+      ]
+    },
+    {
+      "name": "POWER Engineers",
+      "position": "Senior Adv. Software Dev. / Area Lead, Digital Solutions",
+      "location": "United States",
+      "startDate": "Oct 2023",
+      "endDate": "Dec 2025",
+      "includeInPdf": true,
+      "summary": "Launched and led the Digital Solutions Department in Production Solutions, architecting enterprise AI, RAG, and Knowledge Graph systems while modernizing software delivery.",
+      "highlights": [
+        "Built a high-performing Digital Solutions engineering team from the ground up to execute the enterprise AI and NLP roadmap.",
+        "Architected enterprise AI, RAG, and Knowledge Graph solutions to resolve data silos and capture engineering tribal knowledge.",
+        "Established DevOps, CI/CD, and Agile software development standards across operations, improving code quality and delivery velocity."
+      ]
+    },
+    {
+      "name": "POWER Engineers",
+      "position": "Digital Transformation Architect",
+      "location": "United States",
+      "startDate": "Nov 2021",
+      "endDate": "Oct 2023",
+      "includeInPdf": true,
+      "summary": "Drove enterprise-wide digital transformation strategy, technology roadmapping, and high-impact software architecture bridging specialized engineering units with scalable platforms.",
+      "highlights": [
+        "Led evaluation and adoption of emerging engineering technologies and scalable enterprise software architectures.",
+        "Mentored engineering teams and demonstrated practical business value across power-delivery digital initiatives."
+      ]
+    },
+    {
+      "name": "Southern Company",
+      "position": "Principal System Architect, Transmission & Substation Design",
+      "location": "Birmingham, AL",
+      "startDate": "Nov 2010",
+      "endDate": "Nov 2021",
+      "includeInPdf": true,
+      "summary": "Primary business-side system architect for complex transmission and substation engineering design systems across four utility operating companies.",
+      "highlights": [
+        "Led full-stack development and integration of enterprise engineering data platforms, REST microservices, Autodesk Vault workflows, and early digital twin solutions.",
+        "Served as enterprise subject matter expert for CAD/BIM standardization, large-scale data integration, and engineering software governance."
+      ]
+    },
+    {
+      "name": "Southern Company",
+      "position": "Information Systems Team Lead & Senior Developer (Pool Billing)",
+      "location": "Birmingham, AL",
+      "startDate": "Jun 2007",
+      "endDate": "Nov 2010",
+      "includeInPdf": true,
+      "summary": "Led development and maintenance of enterprise Pool Billing software, improving application performance by over 50% and cutting billing cycle time from 4 days to 3 days.",
+      "highlights": []
+    },
+    {
+      "name": "Earlier Software, Academic & Field Engineering Roles",
+      "position": "Senior Developer, Adjunct Faculty & Civil Surveying/Drafting",
+      "location": "Birmingham, AL",
+      "startDate": "1999",
+      "endDate": "2012",
+      "includeInPdf": true,
+      "summary": "Senior Software Developer II at Nielsen (2005 - 2007); Lead Software Developer at AT&T / BellSouth (2004 - 2005); Contract .NET Developer & MIS Coordinator (2002 - 2004); Civil Surveying & Construction Layout Drafting (1999 - 2002); Adjunct Faculty in Information Systems at University of Phoenix (2008 - 2010) and ITT Technical Institute (2010 - 2012).",
+      "highlights": []
+    },
+    {
+      "name": "United States Army",
+      "position": "Chemical Weapons Specialist (Recon Identifier), Sergeant (E-5)",
+      "location": "United States",
+      "startDate": "Mar 1991",
+      "endDate": "Dec 1999",
+      "includeInPdf": true,
+      "summary": "Served as Team, Squad, and Company NBC NCO with honorable discharge. Academic Honor Graduate across Primary Leadership Development Course (PLDC), Basic Non-Commissioned Officer Course (BNCOC), and Chemical Reconnaissance School.",
+      "highlights": []
+    }
+  ],
+  "industryInvolvement": [
+    {
+      "organization": "Substation Design Solutions Industry Consortium (SDSIC)",
+      "role": "Content Subcommittee Special Advisor",
+      "period": "2024 - Present"
+    },
+    {
+      "organization": "Substation Design Solutions Industry Consortium (SDSIC)",
+      "role": "Innovation Committee Co-Chair",
+      "period": "Apr 2023 - May 2024"
+    },
+    {
+      "organization": "Substation Design Solutions Industry Consortium (SDSIC)",
+      "role": "Technology Group Chair",
+      "period": "Jan 2020 - Nov 2021"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Capella University",
+      "studyType": "Master of Science",
+      "area": "Software Design",
+      "startDate": "2003",
+      "endDate": "2007"
+    },
+    {
+      "institution": "Herzing University",
+      "studyType": "B.S. Software Design & A.S. Software Engineering",
+      "area": "Software Engineering",
+      "startDate": "",
+      "endDate": ""
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Ontotext Academy: GraphDB & Knowledge Graphs (2 Certificates)",
+      "issuer": "Ontotext",
+      "date": "Jul 2024",
+      "url": "https://lms-academy.ontotext.com/app/certificate/c95e74b2-775f-4740-9d9f-bec52d052220"
+    },
+    {
+      "name": "Introduction to Onshape API",
+      "issuer": "Onshape by PTC",
+      "date": "Apr 2025",
+      "url": ""
+    },
+    {
+      "name": "Introducing Semantic Kernel: Building AI-Based Apps",
+      "issuer": "LinkedIn Learning / Microsoft",
+      "date": "Jul 2023",
+      "url": "https://www.linkedin.com/learning/certificates/53522e542ef04761c60336572552b95b5a4854f18da06c7eb2ec06a35b8c1e74"
+    },
+    {
+      "name": "Scrum: The Basics",
+      "issuer": "LinkedIn Learning",
+      "date": "Jan 2023",
+      "url": "https://www.linkedin.com/learning/certificates/954c868c7a435f87ce02d00c9fcc26c55d606c0fd3e94cd29f64cc3932526d9e"
+    }
+  ],
+  "selectedMedia": {
+    "articles": [
+      {
+        "title": "Building a Better Generative AI: How Knowledge Graphs Will Improve Our RAG-Powered Chatbot",
+        "publisher": "EnergyCentral",
+        "date": "Dec 2024",
+        "url": "https://energycentral.com/o/power-engineers/building-better-generative-ai%E2%80%94how-knowledge-graphs-will-improve-our-rag-powered"
+      },
+      {
+        "title": "The AI Revolution (Quoted Industry Expert)",
+        "publisher": "ACEC Engineering Inc.",
+        "date": "2024",
+        "url": "https://read.nxtbook.com/acec/engineering_inc/issue_two_2024/the_ai_revolution.html"
+      },
+      {
+        "title": "Use RAG to Polish Your Chatbot: Retrieval-Augmented Generation Improves the 'I' in AI",
+        "publisher": "EnergyCentral",
+        "date": "Dec 2023",
+        "url": "https://energycentral.com/o/power-engineers-environmental/use-rag-polish-your-chatbot"
+      }
+    ],
+    "podcastsAndTalks": [
+      {
+        "title": "Ground Truth Before Design (To Build Is Human Podcast)",
+        "venue": "TonicDM",
+        "date": "2025 / 2026",
+        "url": "https://gablmedia.com/ground-truth-before-design"
+      },
+      {
+        "title": "Data-Driven Power Plays: How AEC Leaders Are Building AI-Ready Firms",
+        "venue": "ACEC National Fall Conference",
+        "date": "Fall 2025",
+        "url": "https://www.youtube.com/watch?v=_olDvmxZDqU"
+      },
+      {
+        "title": "AI in the Electric Utility Space (4-Episode Series)",
+        "venue": "SDSIC PowerUp Podcast",
+        "date": "Dec 2024 - Jan 2025",
+        "url": "https://podcasts.apple.com/us/podcast/episode-1-of-our-3-episode-series-on-ai-in-the/id1669582312?i=1000678972870"
+      },
+      {
+        "title": "IEC CIM for Electrical Utility Software Integration",
+        "venue": "SDSIC Nashville",
+        "date": "Apr 2023",
+        "url": ""
+      },
+      {
+        "title": "Dig Deeper into Data with Forge and Digital Twins",
+        "venue": "Autodesk University",
+        "date": "2021",
+        "url": "https://www.autodesk.com/autodesk-university/class/Dig-Deeper-Data-Forge-and-Digital-Twins-2021"
+      }
+    ]
+  },
+  "coreCompetencies": [
+    {
+      "group": "AI, ML & Knowledge Graphs",
+      "items": ["Applied AI/ML Strategy", "LLMs & GraphRAG", "IEC CIM (61970 / 61968)", "RDF / OWL 2 / SHACL / SPARQL", "JSON-LD", "Ontotext GraphDB", "Azure OpenAI & AI Governance"]
+    },
+    {
+      "group": "Software & Platform Architecture",
+      "items": ["Enterprise Solution Architecture", "C# / .NET / Rust / Python", "REST APIs & Microservices", "Microsoft Azure & Cloud Architecture", "DevOps, CI/CD & Agile", "Engineering Leadership"]
+    },
+    {
+      "group": "Utility & Engineering Systems",
+      "items": ["Substation & Transmission Design Systems", "CAD / BIM Standardization", "Autodesk Vault, Forge & BIM 360", "Digital Twins & Asset Lifecycles", "Cross-Tool Data Interoperability"]
+    }
+  ]
+}

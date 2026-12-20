@@ -7,6 +7,8 @@ description: Solution Architect, software engineer, and independent researcher f
 
 **Shawn Weekly** is a Principal Solution Architect, software engineer, and independent researcher with more than twenty years of experience across electrical utility design systems, enterprise software architecture, IEC CIM data modeling, knowledge graphs, and applied AI/ML.
 
+**Resume / CV:** [View Web Resume](/about/resume/) · [Download PDF](/Shawn-Weekly-Resume.pdf) · [Download JSON](/resume.json)
+
 *Note: Writing, open-source tooling, and independent research published on cimbology.com represent my own views and work.*
 
 ## Focus Areas
@@ -71,6 +73,7 @@ Active contributor in the **Substation Design Solutions Industry Consortium (SDS
 
 ## Links
 
+- **Resume / CV:** [Web Resume](/about/resume/) · [PDF](/Shawn-Weekly-Resume.pdf) · [JSON](/resume.json)
 - **LinkedIn:** [linkedin.com/in/shawn-o-weekly](https://www.linkedin.com/in/shawn-o-weekly)
 - **GitHub:** [github.com/s-o-w](https://github.com/s-o-w)
 - **dotTC57 Repository:** [github.com/s-o-w/dotTC57](https://github.com/s-o-w/dotTC57)

@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "verify:ontologies": "node scripts/verify-ontologies.mjs",
-    "generate": "node scripts/generate-docs.mjs",
+    "generate": "node scripts/generate-docs.mjs && node scripts/build-resume.mjs",
+    "resume": "node scripts/build-resume.mjs",
+    "resume:pdf": "node scripts/build-resume.mjs --pdf",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",

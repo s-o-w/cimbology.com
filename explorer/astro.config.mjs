@@ -153,6 +153,7 @@ export default defineConfig({
             { label: 'Graph-Grounded AI', slug: 'research/ai-and-engineering' },
             { label: 'Timeline', slug: 'research/timeline', attrs: { class: 'cimbology-sidebar-sep' } },
             { label: 'About Shawn Weekly', slug: 'about' },
+            { label: 'Resume / CV', slug: 'about/resume' },
           ],
         },
         {
