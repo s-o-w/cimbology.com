@@ -1,0 +1,435 @@
+{
+  "ungrounded_flash": {
+    "benchmark": "CIM-Bench v1",
+    "total": 120,
+    "correct": 105,
+    "accuracy_pct": 87.5,
+    "by_track": {
+      "core": {
+        "correct": 58,
+        "total": 60,
+        "accuracy_pct": 96.67
+      },
+      "long_tail": {
+        "correct": 47,
+        "total": 60,
+        "accuracy_pct": 78.33
+      }
+    },
+    "by_category": {
+      "declaring_class": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "reverse_reference": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "package_tier": {
+        "correct": 9,
+        "total": 10,
+        "accuracy_pct": 90.0
+      },
+      "enum_literal": {
+        "correct": 9,
+        "total": 10,
+        "accuracy_pct": 90.0
+      },
+      "hallucination_trap": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "topology_and_datatypes": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "exact_package": {
+        "correct": 12,
+        "total": 15,
+        "accuracy_pct": 80.0
+      },
+      "exact_field_range": {
+        "correct": 14,
+        "total": 15,
+        "accuracy_pct": 93.33
+      },
+      "long_tail_tier": {
+        "correct": 13,
+        "total": 15,
+        "accuracy_pct": 86.67
+      },
+      "direct_base_class": {
+        "correct": 6,
+        "total": 10,
+        "accuracy_pct": 60.0
+      },
+      "enum_code_or_membership": {
+        "correct": 2,
+        "total": 5,
+        "accuracy_pct": 40.0
+      }
+    },
+    "misses": [
+      {
+        "id": "CIMB-028",
+        "track": "core",
+        "category": "package_tier",
+        "given": "Informative",
+        "expected": "Normative",
+        "note": "IEC61968.Work"
+      },
+      {
+        "id": "CIMB-037",
+        "track": "core",
+        "category": "enum_literal",
+        "given": "no",
+        "expected": "yes",
+        "note": "cim:WireMaterialKind.acsr"
+      },
+      {
+        "id": "CIMB-064",
+        "track": "long_tail",
+        "category": "exact_package",
+        "given": "IEC61968.Assets",
+        "expected": "IEC61968.AssetInfo.Assets",
+        "note": "Normative (enum)"
+      },
+      {
+        "id": "CIMB-070",
+        "track": "long_tail",
+        "category": "exact_package",
+        "given": "IEC61968.Assets",
+        "expected": "IEC61968.AssetInfo.Assets",
+        "note": "Normative (class)"
+      },
+      {
+        "id": "CIMB-075",
+        "track": "long_tail",
+        "category": "exact_package",
+        "given": "IEC61970.Base.Domain",
+        "expected": "IEC61968.InfIEC61968.InfCommon",
+        "note": "Informative (class)"
+      },
+      {
+        "id": "CIMB-081",
+        "track": "long_tail",
+        "category": "exact_field_range",
+        "given": "PU",
+        "expected": [
+          "PerCent",
+          "cim:PerCent"
+        ],
+        "note": "rangeLabel=cim:PerCent"
+      },
+      {
+        "id": "CIMB-099",
+        "track": "long_tail",
+        "category": "long_tail_tier",
+        "given": "Normative",
+        "expected": "Informative",
+        "note": "IEC61970.Dynamics.StandardModels.InfHVDCDynamics.CSC"
+      },
+      {
+        "id": "CIMB-100",
+        "track": "long_tail",
+        "category": "long_tail_tier",
+        "given": "Normative",
+        "expected": "Informative",
+        "note": "IEC61970.Dynamics.StandardModels.InfHVDCDynamics.VSC"
+      },
+      {
+        "id": "CIMB-108",
+        "track": "long_tail",
+        "category": "direct_base_class",
+        "given": "LimitDependency",
+        "expected": "EnvironmentalDependentLimit",
+        "note": "package=IEC61970.InfIEC61970.InfOperationalLimits"
+      },
+      {
+        "id": "CIMB-110",
+        "track": "long_tail",
+        "category": "direct_base_class",
+        "given": "IdentifiedObject",
+        "expected": "WorkIdentifiedObject",
+        "note": "package=IEC61968.InfIEC61968.InfWork"
+      },
+      {
+        "id": "CIMB-114",
+        "track": "long_tail",
+        "category": "direct_base_class",
+        "given": "IdentifiedObject",
+        "expected": "ErpIdentifiedObject",
+        "note": "package=IEC61968.InfIEC61968.InfERPSupport"
+      },
+      {
+        "id": "CIMB-115",
+        "track": "long_tail",
+        "category": "direct_base_class",
+        "given": "Document",
+        "expected": "WorkDocument",
+        "note": "package=IEC61968.InfIEC61968.InfWork"
+      },
+      {
+        "id": "CIMB-116",
+        "track": "long_tail",
+        "category": "enum_code_or_membership",
+        "given": "1",
+        "expected": "0",
+        "note": "cim:PinEquipmentKind.inService = 0"
+      },
+      {
+        "id": "CIMB-118",
+        "track": "long_tail",
+        "category": "enum_code_or_membership",
+        "given": "20",
+        "expected": "23",
+        "note": "cim:OilAnalysisMetalsAnalogKind.titanium = 23"
+      },
+      {
+        "id": "CIMB-120",
+        "track": "long_tail",
+        "category": "enum_code_or_membership",
+        "given": "37",
+        "expected": "72",
+        "note": "cim:MeasuringPeriodKind.rollingBlock15MinIntvl3MinSubIntvl = 72"
+      }
+    ]
+  },
+  "ungrounded_pro": {
+    "benchmark": "CIM-Bench v1",
+    "total": 120,
+    "correct": 110,
+    "accuracy_pct": 91.67,
+    "by_track": {
+      "core": {
+        "correct": 58,
+        "total": 60,
+        "accuracy_pct": 96.67
+      },
+      "long_tail": {
+        "correct": 52,
+        "total": 60,
+        "accuracy_pct": 86.67
+      }
+    },
+    "by_category": {
+      "declaring_class": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "reverse_reference": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "package_tier": {
+        "correct": 8,
+        "total": 10,
+        "accuracy_pct": 80.0
+      },
+      "enum_literal": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "hallucination_trap": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "topology_and_datatypes": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "exact_package": {
+        "correct": 13,
+        "total": 15,
+        "accuracy_pct": 86.67
+      },
+      "exact_field_range": {
+        "correct": 15,
+        "total": 15,
+        "accuracy_pct": 100.0
+      },
+      "long_tail_tier": {
+        "correct": 13,
+        "total": 15,
+        "accuracy_pct": 86.67
+      },
+      "direct_base_class": {
+        "correct": 8,
+        "total": 10,
+        "accuracy_pct": 80.0
+      },
+      "enum_code_or_membership": {
+        "correct": 3,
+        "total": 5,
+        "accuracy_pct": 60.0
+      }
+    },
+    "misses": [
+      {
+        "id": "CIMB-027",
+        "track": "core",
+        "category": "package_tier",
+        "given": "Informative",
+        "expected": "Normative",
+        "note": "IEC61968.AssetInfo"
+      },
+      {
+        "id": "CIMB-028",
+        "track": "core",
+        "category": "package_tier",
+        "given": "Informative",
+        "expected": "Normative",
+        "note": "IEC61968.Work"
+      },
+      {
+        "id": "CIMB-064",
+        "track": "long_tail",
+        "category": "exact_package",
+        "given": "IEC61968.AssetMeas",
+        "expected": "IEC61968.AssetInfo.Assets",
+        "note": "Normative (enum)"
+      },
+      {
+        "id": "CIMB-070",
+        "track": "long_tail",
+        "category": "exact_package",
+        "given": "IEC61968.AssetMeas",
+        "expected": "IEC61968.AssetInfo.Assets",
+        "note": "Normative (class)"
+      },
+      {
+        "id": "CIMB-099",
+        "track": "long_tail",
+        "category": "long_tail_tier",
+        "given": "Normative",
+        "expected": "Informative",
+        "note": "IEC61970.Dynamics.StandardModels.InfHVDCDynamics.CSC"
+      },
+      {
+        "id": "CIMB-100",
+        "track": "long_tail",
+        "category": "long_tail_tier",
+        "given": "Normative",
+        "expected": "Informative",
+        "note": "IEC61970.Dynamics.StandardModels.InfHVDCDynamics.VSC"
+      },
+      {
+        "id": "CIMB-114",
+        "track": "long_tail",
+        "category": "direct_base_class",
+        "given": "IdentifiedObject",
+        "expected": "ErpIdentifiedObject",
+        "note": "package=IEC61968.InfIEC61968.InfERPSupport"
+      },
+      {
+        "id": "CIMB-115",
+        "track": "long_tail",
+        "category": "direct_base_class",
+        "given": "WorkIdentifiedObject",
+        "expected": "WorkDocument",
+        "note": "package=IEC61968.InfIEC61968.InfWork"
+      },
+      {
+        "id": "CIMB-118",
+        "track": "long_tail",
+        "category": "enum_code_or_membership",
+        "given": "17",
+        "expected": "23",
+        "note": "cim:OilAnalysisMetalsAnalogKind.titanium = 23"
+      },
+      {
+        "id": "CIMB-120",
+        "track": "long_tail",
+        "category": "enum_code_or_membership",
+        "given": "37",
+        "expected": "72",
+        "note": "cim:MeasuringPeriodKind.rollingBlock15MinIntvl3MinSubIntvl = 72"
+      }
+    ]
+  },
+  "grounded_flash_ask_cim": {
+    "benchmark": "CIM-Bench v1",
+    "total": 120,
+    "correct": 120,
+    "accuracy_pct": 100.0,
+    "by_track": {
+      "core": {
+        "correct": 60,
+        "total": 60,
+        "accuracy_pct": 100.0
+      },
+      "long_tail": {
+        "correct": 60,
+        "total": 60,
+        "accuracy_pct": 100.0
+      }
+    },
+    "by_category": {
+      "declaring_class": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "reverse_reference": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "package_tier": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "enum_literal": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "hallucination_trap": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "topology_and_datatypes": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "exact_package": {
+        "correct": 15,
+        "total": 15,
+        "accuracy_pct": 100.0
+      },
+      "exact_field_range": {
+        "correct": 15,
+        "total": 15,
+        "accuracy_pct": 100.0
+      },
+      "long_tail_tier": {
+        "correct": 15,
+        "total": 15,
+        "accuracy_pct": 100.0
+      },
+      "direct_base_class": {
+        "correct": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "enum_code_or_membership": {
+        "correct": 5,
+        "total": 5,
+        "accuracy_pct": 100.0
+      }
+    },
+    "misses": []
+  }
+}

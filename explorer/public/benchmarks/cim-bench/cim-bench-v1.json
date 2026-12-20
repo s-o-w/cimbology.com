@@ -1,0 +1,1180 @@
+{
+  "name": "CIM-Bench v1",
+  "version": "1.1.0",
+  "generated_from": {
+    "source": "dotTC57",
+    "version": "1.1.0",
+    "sourceCommit": "87e9201",
+    "cimVersions": {
+      "iec61968": {
+        "version": "IEC61968CIM13v13b",
+        "date": "2022-07-04"
+      },
+      "iec61970": {
+        "version": "IEC61970CIM17v40",
+        "date": "2020-08-24"
+      }
+    }
+  },
+  "question_count": 120,
+  "tracks": [
+    "core",
+    "long_tail"
+  ],
+  "seed": 20261219,
+  "questions": [
+    {
+      "id": "CIMB-001",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `ratedCurrent` that applies to `Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Switch",
+      "note": "cim:Switch.ratedCurrent"
+    },
+    {
+      "id": "CIMB-002",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `normalOpen` that applies to `Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Switch",
+      "note": "cim:Switch.normalOpen"
+    },
+    {
+      "id": "CIMB-003",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `inTransitTime` that applies to `Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Breaker",
+      "note": "cim:Breaker.inTransitTime"
+    },
+    {
+      "id": "CIMB-004",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `inService` that applies to `Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Equipment",
+      "note": "cim:Equipment.inService"
+    },
+    {
+      "id": "CIMB-005",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `PSRType` that applies to `Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "PowerSystemResource",
+      "note": "cim:PowerSystemResource.PSRType"
+    },
+    {
+      "id": "CIMB-006",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `mRID` that applies to `Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "IdentifiedObject",
+      "note": "cim:IdentifiedObject.mRID"
+    },
+    {
+      "id": "CIMB-007",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `Terminal` that applies to `CurrentTransformer`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "AuxiliaryEquipment",
+      "note": "cim:AuxiliaryEquipment.Terminal"
+    },
+    {
+      "id": "CIMB-008",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `accuracyClass` that applies to `CurrentTransformer`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "CurrentTransformer",
+      "note": "cim:CurrentTransformer.accuracyClass"
+    },
+    {
+      "id": "CIMB-009",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `sequenceNumber` that applies to `Terminal`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "ACDCTerminal",
+      "note": "cim:ACDCTerminal.sequenceNumber"
+    },
+    {
+      "id": "CIMB-010",
+      "track": "core",
+      "category": "declaring_class",
+      "prompt": "In IEC CIM100 (dotTC57), which exact CIM class declares the property `r` that applies to `ACLineSegment`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "ACLineSegment",
+      "note": "cim:ACLineSegment.r"
+    },
+    {
+      "id": "CIMB-011",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:InterruptingMediumKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "InterrupterUnitInfo"
+      ],
+      "note": "1 valid referencing class(es): InterrupterUnitInfo"
+    },
+    {
+      "id": "CIMB-012",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:WireMaterialKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "WireInfo"
+      ],
+      "note": "1 valid referencing class(es): WireInfo"
+    },
+    {
+      "id": "CIMB-013",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:CableConstructionKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "CableInfo"
+      ],
+      "note": "1 valid referencing class(es): CableInfo"
+    },
+    {
+      "id": "CIMB-014",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:CoolingKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "CoolingPowerRating"
+      ],
+      "note": "1 valid referencing class(es): CoolingPowerRating"
+    },
+    {
+      "id": "CIMB-015",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:WindingConnection`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PowerTransformerEnd",
+        "TransformerEndInfo"
+      ],
+      "note": "2 valid referencing class(es): PowerTransformerEnd, TransformerEndInfo"
+    },
+    {
+      "id": "CIMB-016",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:PotentialTransformerKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PotentialTransformer"
+      ],
+      "note": "1 valid referencing class(es): PotentialTransformer"
+    },
+    {
+      "id": "CIMB-017",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:BushingInsulationKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "BushingInfo"
+      ],
+      "note": "1 valid referencing class(es): BushingInfo"
+    },
+    {
+      "id": "CIMB-018",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:CableOuterJacketKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "CableInfo"
+      ],
+      "note": "1 valid referencing class(es): CableInfo"
+    },
+    {
+      "id": "CIMB-019",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:CableShieldMaterialKind`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "CableInfo"
+      ],
+      "note": "1 valid referencing class(es): CableInfo"
+    },
+    {
+      "id": "CIMB-020",
+      "track": "core",
+      "category": "reverse_reference",
+      "prompt": "Name one exact IEC CIM100 class that has a direct field whose range is `cim:UnitMultiplier`. Answer with one exact CIM class name only.",
+      "answer_type": "one_of",
+      "expected": [
+        "AccountingUnit",
+        "BasicIntervalSchedule",
+        "Control",
+        "Curve",
+        "DERMonitorableParameter",
+        "Measurement",
+        "ProtectionEquipment",
+        "ReadingType",
+        "RegulatingControl"
+      ],
+      "note": "9 valid referencing class(es): AccountingUnit, BasicIntervalSchedule, Control, Curve, DERMonitorableParameter"
+    },
+    {
+      "id": "CIMB-021",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:CompatibleUnit` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfWork"
+    },
+    {
+      "id": "CIMB-022",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:InstanceSet` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61970.InfIEC61970.Part303.GenericDataSet"
+    },
+    {
+      "id": "CIMB-023",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:CoolingKind` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfAssets"
+    },
+    {
+      "id": "CIMB-024",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:WireSpacingInfo` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61968.AssetInfo"
+    },
+    {
+      "id": "CIMB-025",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:ProtectionEquipment` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.Protection"
+    },
+    {
+      "id": "CIMB-026",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:Breaker` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.Wires"
+    },
+    {
+      "id": "CIMB-027",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:InterrupterUnitInfo` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61968.AssetInfo"
+    },
+    {
+      "id": "CIMB-028",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:WorkOrder` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61968.Work"
+    },
+    {
+      "id": "CIMB-029",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:Asset` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61968.AssetInfo.Assets"
+    },
+    {
+      "id": "CIMB-030",
+      "track": "core",
+      "category": "package_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:Substation` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.Core"
+    },
+    {
+      "id": "CIMB-031",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:InterruptingMediumKind` define the exact literal `vacuum` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:InterruptingMediumKind.vacuum"
+    },
+    {
+      "id": "CIMB-032",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:InterruptingMediumKind` define the exact literal `gasSinglePressure` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:InterruptingMediumKind.gasSinglePressure"
+    },
+    {
+      "id": "CIMB-033",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:InterruptingMediumKind` define the exact literal `sf6` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "cim:InterruptingMediumKind.sf6"
+    },
+    {
+      "id": "CIMB-034",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:PhaseCode` define the exact literal `ABCN` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:PhaseCode.ABCN"
+    },
+    {
+      "id": "CIMB-035",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:WindingConnection` define the exact literal `Yn` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:WindingConnection.Yn"
+    },
+    {
+      "id": "CIMB-036",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:CableConstructionKind` define the exact literal `stranded` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:CableConstructionKind.stranded"
+    },
+    {
+      "id": "CIMB-037",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:WireMaterialKind` define the exact literal `acsr` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:WireMaterialKind.acsr"
+    },
+    {
+      "id": "CIMB-038",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:WireMaterialKind` define the exact literal `copperCladSteel` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "cim:WireMaterialKind.copperCladSteel"
+    },
+    {
+      "id": "CIMB-039",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:SealKind` define the exact literal `lock` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "yes",
+      "note": "cim:SealKind.lock"
+    },
+    {
+      "id": "CIMB-040",
+      "track": "core",
+      "category": "enum_literal",
+      "prompt": "Does IEC CIM100 enumeration `cim:CoolingKind` define the exact literal `ONAN` (exact spelling/casing)? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "cim:CoolingKind.ONAN"
+    },
+    {
+      "id": "CIMB-041",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:ArcChute`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-042",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:CircuitBreakerUnit`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-043",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:TransformerCoolingType`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-044",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:SubstationFence`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-045",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:BusbarRating`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-046",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:CircuitBreakerInfo`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-047",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:RelaySettingGroup`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-048",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:SwitchgearCabinet`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-049",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:GroundGridMesh`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-050",
+      "track": "core",
+      "category": "hallucination_trap",
+      "prompt": "Does IEC CIM100 (dotTC57) define a top-level class, enum, or datatype named `cim:FeederHeadBreaker`? Answer with `yes` or `no` only.",
+      "answer_type": "exact_string",
+      "expected": "no",
+      "note": "Not in IEC CIM100 / dotTC57"
+    },
+    {
+      "id": "CIMB-051",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, which exact field on `AuxiliaryEquipment` connects a `CurrentTransformer` to a `Terminal`? Answer with `Class.field` only.",
+      "answer_type": "exact_string",
+      "expected": "AuxiliaryEquipment.Terminal",
+      "note": ""
+    },
+    {
+      "id": "CIMB-052",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, which exact field on `ProtectionEquipment` points to the `ProtectedSwitch` / `Breaker` instances it trips? Answer with `Class.field` only.",
+      "answer_type": "exact_string",
+      "expected": "ProtectionEquipment.ProtectedSwitches",
+      "note": ""
+    },
+    {
+      "id": "CIMB-053",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, which exact field on `ProtectionEquipment` points to the protected `ConductingEquipment`? Answer with `Class.field` only.",
+      "answer_type": "exact_string",
+      "expected": "ProtectionEquipment.ConductingEquipments",
+      "note": ""
+    },
+    {
+      "id": "CIMB-054",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, what is the canonical child-to-parent written-end predicate for placing an `Equipment` inside an `EquipmentContainer`? Answer with `Class.field` only.",
+      "answer_type": "exact_string",
+      "expected": "Equipment.EquipmentContainer",
+      "note": ""
+    },
+    {
+      "id": "CIMB-055",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, what is the canonical child-to-parent written-end predicate for placing a `VoltageLevel` inside a `Substation`? Answer with `Class.field` only.",
+      "answer_type": "exact_string",
+      "expected": "VoltageLevel.Substation",
+      "note": ""
+    },
+    {
+      "id": "CIMB-056",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, what is the exact lowest common ancestor (nearest shared superclass) of `Breaker` and `Disconnector`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Switch",
+      "note": ""
+    },
+    {
+      "id": "CIMB-057",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100, what is the exact lowest common ancestor (nearest shared superclass) of `CurrentTransformer` and `PotentialTransformer`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Sensor",
+      "note": ""
+    },
+    {
+      "id": "CIMB-058",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100 (dotTC57), what is the unit enumeration class (`UnitSymbol` or `Currency`) for `cim:Money`? Answer with the exact CIM enum name only.",
+      "answer_type": "exact_string",
+      "expected": "Currency",
+      "note": ""
+    },
+    {
+      "id": "CIMB-059",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact `UnitSymbol` literal for `cim:Conductance`? Answer with the exact literal only.",
+      "answer_type": "exact_string",
+      "expected": "S",
+      "note": ""
+    },
+    {
+      "id": "CIMB-060",
+      "track": "core",
+      "category": "topology_and_datatypes",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact `equivalentXsd` for `cim:AngleRadians`? Answer with `xsd:...` only.",
+      "answer_type": "exact_string",
+      "expected": "xsd:float",
+      "note": ""
+    },
+    {
+      "id": "CIMB-061",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:PhaseTapChangerAsymmetrical` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Base.Wires",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-062",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:WindUVRTQcontrolModeKind` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Dynamics.StandardModels.WindDynamics",
+      "note": "Normative (enum)"
+    },
+    {
+      "id": "CIMB-063",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:WindContRotorRIEC` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Dynamics.StandardModels.WindDynamics",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-064",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:OilTemperatureSource` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61968.AssetInfo.Assets",
+      "note": "Normative (enum)"
+    },
+    {
+      "id": "CIMB-065",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:ErpItemMaster` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61968.InfIEC61968.InfERPSupport",
+      "note": "Informative (class)"
+    },
+    {
+      "id": "CIMB-066",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:ExcDC1A` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Dynamics.StandardModels.ExcitationSystemDynamics",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-067",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:FaultImpedance` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Base.Faults",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-068",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:ProtectiveActionAdjustmentKind` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.InfIEC61970.InfSIPS",
+      "note": "Informative (enum)"
+    },
+    {
+      "id": "CIMB-069",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:TransformerFunctionKind` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61968.InfIEC61968.InfAssetInfo",
+      "note": "Informative (enum)"
+    },
+    {
+      "id": "CIMB-070",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:TAPPIStandard` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61968.AssetInfo.Assets",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-071",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:VoltagePerReactivePower` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Base.Domain",
+      "note": "Normative (quantityDatatype)"
+    },
+    {
+      "id": "CIMB-072",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:Damping` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Base.Domain",
+      "note": "Normative (quantityDatatype)"
+    },
+    {
+      "id": "CIMB-073",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:OverexcLimX1` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Dynamics.StandardModels.OverexcitationLimiterDynamics",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-074",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:ExcIEEEDC4B` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61970.Dynamics.StandardModels.ExcitationSystemDynamics",
+      "note": "Normative (class)"
+    },
+    {
+      "id": "CIMB-075",
+      "track": "long_tail",
+      "category": "exact_package",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact dot-separated package path containing `cim:Ratio` (for example `IEC61970.Base.Wires`)? Answer with the exact package path only.",
+      "answer_type": "exact_string",
+      "expected": "IEC61968.InfIEC61968.InfCommon",
+      "note": "Informative (class)"
+    },
+    {
+      "id": "CIMB-076",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:FossilSteamSupply.feedWaterTC` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "Seconds",
+        "cim:Seconds"
+      ],
+      "note": "rangeLabel=cim:Seconds"
+    },
+    {
+      "id": "CIMB-077",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:ExcIEEEST7B.tia` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "Seconds",
+        "cim:Seconds"
+      ],
+      "note": "rangeLabel=cim:Seconds"
+    },
+    {
+      "id": "CIMB-078",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:OperatingMechanismInfo.mechanismKind` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "OperatingMechanismKind",
+        "cim:OperatingMechanismKind"
+      ],
+      "note": "rangeLabel=cim:OperatingMechanismKind"
+    },
+    {
+      "id": "CIMB-079",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:GovGAST3.mxef` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PU",
+        "cim:PU"
+      ],
+      "note": "rangeLabel=cim:PU"
+    },
+    {
+      "id": "CIMB-080",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:GovHydroWEH.mwbase` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "ActivePower",
+        "cim:ActivePower"
+      ],
+      "note": "rangeLabel=cim:ActivePower"
+    },
+    {
+      "id": "CIMB-081",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:ShortCircuitTest.voltage` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PerCent",
+        "cim:PerCent"
+      ],
+      "note": "rangeLabel=cim:PerCent"
+    },
+    {
+      "id": "CIMB-082",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:EndDeviceControl.scheduledInterval` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "DateTimeInterval",
+        "cim:DateTimeInterval"
+      ],
+      "note": "rangeLabel=cim:DateTimeInterval"
+    },
+    {
+      "id": "CIMB-083",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:ExcIEEEST7B.vrmax` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PU",
+        "cim:PU"
+      ],
+      "note": "rangeLabel=cim:PU"
+    },
+    {
+      "id": "CIMB-084",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:PetersenCoil.nominalU` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "Voltage",
+        "cim:Voltage"
+      ],
+      "note": "rangeLabel=cim:Voltage"
+    },
+    {
+      "id": "CIMB-085",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:ExcIEEEST4B.kg` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PU",
+        "cim:PU"
+      ],
+      "note": "rangeLabel=cim:PU"
+    },
+    {
+      "id": "CIMB-086",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:PFVArType1IEEEPFController.vpfref` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "PU",
+        "cim:PU"
+      ],
+      "note": "rangeLabel=cim:PU"
+    },
+    {
+      "id": "CIMB-087",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:DemandResponseProgram.UsagePointGroups` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "UsagePointGroup",
+        "cim:UsagePointGroup"
+      ],
+      "note": "rangeLabel=cim:UsagePointGroup"
+    },
+    {
+      "id": "CIMB-088",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:WindContQIEC.windQcontrolModesType` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "WindQcontrolModeKind",
+        "cim:WindQcontrolModeKind"
+      ],
+      "note": "rangeLabel=cim:WindQcontrolModeKind"
+    },
+    {
+      "id": "CIMB-089",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:AssetGroup.kind` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "AssetGroupKind",
+        "cim:AssetGroupKind"
+      ],
+      "note": "rangeLabel=cim:AssetGroupKind"
+    },
+    {
+      "id": "CIMB-090",
+      "track": "long_tail",
+      "category": "exact_field_range",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact range type of field `cim:AccessPermit.applicationNumber` (either the CIM type name like `Voltage` / `Terminal` or XSD type like `xsd:string` / `xsd:boolean`)? Answer with the type only.",
+      "answer_type": "one_of",
+      "expected": [
+        "xsd:string"
+      ],
+      "note": "rangeLabel=xsd:string"
+    },
+    {
+      "id": "CIMB-091",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:NetworkModelCaseDefinition` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61970.InfIEC61970.InfPart303.NetworkModelFrames"
+    },
+    {
+      "id": "CIMB-092",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:ErpLedgerBudget` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfERPSupport"
+    },
+    {
+      "id": "CIMB-093",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:CustomerBillingInfo` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfCustomers"
+    },
+    {
+      "id": "CIMB-094",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:String` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.Domain"
+    },
+    {
+      "id": "CIMB-095",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:ExcST1A` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Dynamics.StandardModels.ExcitationSystemDynamics"
+    },
+    {
+      "id": "CIMB-096",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:Pole` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfAssets"
+    },
+    {
+      "id": "CIMB-097",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:WorkActionKind` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfWork"
+    },
+    {
+      "id": "CIMB-098",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:PropertyUnit` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61968.InfIEC61968.InfWork"
+    },
+    {
+      "id": "CIMB-099",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:VDCOL` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61970.Dynamics.StandardModels.InfHVDCDynamics.CSC"
+    },
+    {
+      "id": "CIMB-100",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:Qmode` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Informative",
+      "note": "IEC61970.Dynamics.StandardModels.InfHVDCDynamics.VSC"
+    },
+    {
+      "id": "CIMB-101",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:PowerSystemStabilizerUserDefined` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Dynamics.UserDefinedModels"
+    },
+    {
+      "id": "CIMB-102",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:BreakerConfiguration` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.Core"
+    },
+    {
+      "id": "CIMB-103",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:BusbarConfiguration` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.Core"
+    },
+    {
+      "id": "CIMB-104",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:OperationalLimitSet` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Base.OperationalLimits"
+    },
+    {
+      "id": "CIMB-105",
+      "track": "long_tail",
+      "category": "long_tail_tier",
+      "prompt": "In IEC CIM100 (dotTC57), is `cim:GovGAST4` in a `Normative` or `Informative` package? Answer with `Normative` or `Informative` only.",
+      "answer_type": "exact_string",
+      "expected": "Normative",
+      "note": "IEC61970.Dynamics.StandardModels.TurbineGovernorDynamics"
+    },
+    {
+      "id": "CIMB-106",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:SwitchingPlanRequest`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "Document",
+      "note": "package=IEC61968.Operations"
+    },
+    {
+      "id": "CIMB-107",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:AssetHealthEvent`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "ActivityRecord",
+      "note": "package=IEC61968.AssetInfo.Assets"
+    },
+    {
+      "id": "CIMB-108",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:TemperaturePolynomialLimit`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "EnvironmentalDependentLimit",
+      "note": "package=IEC61970.InfIEC61970.InfOperationalLimits"
+    },
+    {
+      "id": "CIMB-109",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:StaticVarCompensatorDynamics`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "DynamicsFunctionBlock",
+      "note": "package=IEC61970.Dynamics.StandardModels.StaticVarCompensatorDynamics"
+    },
+    {
+      "id": "CIMB-110",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:CUContractorItem`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "WorkIdentifiedObject",
+      "note": "package=IEC61968.InfIEC61968.InfWork"
+    },
+    {
+      "id": "CIMB-111",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:WindGenTurbineType1bIEC`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "WindTurbineType1or2IEC",
+      "note": "package=IEC61970.Dynamics.StandardModels.WindDynamics"
+    },
+    {
+      "id": "CIMB-112",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:Breaker`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "ProtectedSwitch",
+      "note": "package=IEC61970.Base.Wires"
+    },
+    {
+      "id": "CIMB-113",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:NonlinearShuntCompensatorPhase`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "ShuntCompensatorPhase",
+      "note": "package=IEC61970.Base.Wires"
+    },
+    {
+      "id": "CIMB-114",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:ErpJournalEntry`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "ErpIdentifiedObject",
+      "note": "package=IEC61968.InfIEC61968.InfERPSupport"
+    },
+    {
+      "id": "CIMB-115",
+      "track": "long_tail",
+      "category": "direct_base_class",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact immediate parent (base) class of `cim:BusinessCase`? Answer with the exact CIM class name only.",
+      "answer_type": "exact_string",
+      "expected": "WorkDocument",
+      "note": "package=IEC61968.InfIEC61968.InfWork"
+    },
+    {
+      "id": "CIMB-116",
+      "track": "long_tail",
+      "category": "enum_code_or_membership",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact integer enumeration code for `cim:PinEquipmentKind.inService`? Answer with the integer only.",
+      "answer_type": "exact_string",
+      "expected": "0",
+      "note": "cim:PinEquipmentKind.inService = 0"
+    },
+    {
+      "id": "CIMB-117",
+      "track": "long_tail",
+      "category": "enum_code_or_membership",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact integer enumeration code for `cim:GeneratorControlSource.onAGC`? Answer with the integer only.",
+      "answer_type": "exact_string",
+      "expected": "2",
+      "note": "cim:GeneratorControlSource.onAGC = 2"
+    },
+    {
+      "id": "CIMB-118",
+      "track": "long_tail",
+      "category": "enum_code_or_membership",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact integer enumeration code for `cim:OilAnalysisMetalsAnalogKind.titanium`? Answer with the integer only.",
+      "answer_type": "exact_string",
+      "expected": "23",
+      "note": "cim:OilAnalysisMetalsAnalogKind.titanium = 23"
+    },
+    {
+      "id": "CIMB-119",
+      "track": "long_tail",
+      "category": "enum_code_or_membership",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact integer enumeration code for `cim:AreaKind.state`? Answer with the integer only.",
+      "answer_type": "exact_string",
+      "expected": "4",
+      "note": "cim:AreaKind.state = 4"
+    },
+    {
+      "id": "CIMB-120",
+      "track": "long_tail",
+      "category": "enum_code_or_membership",
+      "prompt": "In IEC CIM100 (dotTC57), what is the exact integer enumeration code for `cim:MeasuringPeriodKind.rollingBlock15MinIntvl3MinSubIntvl`? Answer with the integer only.",
+      "answer_type": "exact_string",
+      "expected": "72",
+      "note": "cim:MeasuringPeriodKind.rollingBlock15MinIntvl3MinSubIntvl = 72"
+    }
+  ]
+}
