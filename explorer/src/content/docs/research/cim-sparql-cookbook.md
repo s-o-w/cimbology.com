@@ -22,16 +22,13 @@ Uses canonical child-to-parent written-end predicates (`Equipment.EquipmentConta
 ```sparql
 PREFIX cim: <http://iec.ch/TC57/CIM100#>
 
-SELECT ?substationName ?vlName ?breakerName ?nominalKv ?ratedCurrent ?normalOpen
+SELECT ?substationName ?vlName ?breakerName ?nominalVoltageV ?ratedCurrent ?normalOpen
 WHERE {
   ?breaker a cim:Breaker ;
            cim:IdentifiedObject.name ?breakerName .
   OPTIONAL { ?breaker cim:Switch.ratedCurrent ?ratedCurrent . }
   OPTIONAL { ?breaker cim:Switch.normalOpen ?normalOpen . }
-  OPTIONAL {
-    ?breaker cim:ConductingEquipment.BaseVoltage ?bv .
-    ?bv cim:BaseVoltage.nominalVoltage ?nominalKv .
-  }
+  OPTIONAL { ?breaker cim:ConductingEquipment.BaseVoltage ?bvEquip . }
   OPTIONAL {
     ?breaker cim:Equipment.EquipmentContainer ?container .
     OPTIONAL {
@@ -42,7 +39,12 @@ WHERE {
     ?vl a cim:VoltageLevel ;
         cim:IdentifiedObject.name ?vlName ;
         cim:VoltageLevel.Substation ?sub .
+    OPTIONAL { ?vl cim:VoltageLevel.BaseVoltage ?bvVl . }
     ?sub cim:IdentifiedObject.name ?substationName .
+  }
+  OPTIONAL {
+    BIND(COALESCE(?bvEquip, ?bvVl) AS ?bv)
+    ?bv cim:BaseVoltage.nominalVoltage ?nominalVoltageV .
   }
 }
 ORDER BY ?substationName ?vlName ?breakerName
@@ -81,7 +83,8 @@ PREFIX cim: <http://iec.ch/TC57/CIM100#>
 
 SELECT ?relayName ?ansiCode ?protectedName ?trippedBreakerName ?ctName ?ctAccuracy
 WHERE {
-  ?relay a cim:ProtectionEquipment ;
+  VALUES ?relayType { cim:ProtectionEquipment cim:CurrentRelay cim:SynchrocheckRelay }
+  ?relay a ?relayType ;
          cim:IdentifiedObject.name ?relayName .
   OPTIONAL {
     ?relay cim:PowerSystemResource.PSRType ?psrType .

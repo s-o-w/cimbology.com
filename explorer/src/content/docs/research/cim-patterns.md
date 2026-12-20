@@ -34,16 +34,24 @@ In IEC CIM100, both inherit from [`AuxiliaryEquipment`](/cim/iec61970/base/auxil
   "@context": {
     "cim": "http://iec.ch/TC57/CIM100#",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "cim:Equipment.EquipmentContainer": { "@type": "@id" },
     "cim:Terminal.ConductingEquipment": { "@type": "@id" },
     "cim:Terminal.ConnectivityNode": { "@type": "@id" },
     "cim:AuxiliaryEquipment.Terminal": { "@type": "@id" }
   },
   "@graph": [
     {
+      "@id": "urn:uuid:0f4e9b20-1a2b-4c3d-8e4f-5a6b7c8d9e01",
+      "@type": "cim:VoltageLevel",
+      "cim:IdentifiedObject.mRID": "0f4e9b20-1a2b-4c3d-8e4f-5a6b7c8d9e01",
+      "cim:IdentifiedObject.name": "161 kV Bus"
+    },
+    {
       "@id": "urn:uuid:6f9619ff-8b86-d011-b42d-00cf4fc964ff",
       "@type": "cim:Breaker",
       "cim:IdentifiedObject.mRID": "6f9619ff-8b86-d011-b42d-00cf4fc964ff",
-      "cim:IdentifiedObject.name": "CB-101"
+      "cim:IdentifiedObject.name": "CB-101",
+      "cim:Equipment.EquipmentContainer": "urn:uuid:0f4e9b20-1a2b-4c3d-8e4f-5a6b7c8d9e01"
     },
     {
       "@id": "urn:uuid:3b241101-e2bb-4255-8caf-4136c566a962",
@@ -59,6 +67,7 @@ In IEC CIM100, both inherit from [`AuxiliaryEquipment`](/cim/iec61970/base/auxil
       "cim:IdentifiedObject.mRID": "c9a4e210-4f78-4b92-a3e1-7c8d9e0f1234",
       "cim:IdentifiedObject.name": "CT-101-A",
       "cim:CurrentTransformer.accuracyClass": "C800",
+      "cim:Equipment.EquipmentContainer": "urn:uuid:0f4e9b20-1a2b-4c3d-8e4f-5a6b7c8d9e01",
       "cim:AuxiliaryEquipment.Terminal": "urn:uuid:3b241101-e2bb-4255-8caf-4136c566a962"
     }
   ]
