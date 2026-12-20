@@ -1,11 +1,21 @@
 {
   "metadata": {
     "generatedFrom": "dotTC57",
-    "version": "1.0.0",
-    "sourceCommit": "b72346e",
+    "version": "1.1.0",
+    "sourceCommit": "87e9201",
     "baseOntologyUri": "https://cimbology.com/ontology/",
     "cimNamespace": "http://iec.ch/TC57/CIM100#",
     "cimdocNamespace": "https://cimbology.com/ontology/cimdoc#",
+    "cimVersions": {
+      "iec61968": {
+        "version": "IEC61968CIM13v13b",
+        "date": "2022-07-04"
+      },
+      "iec61970": {
+        "version": "IEC61970CIM17v40",
+        "date": "2020-08-24"
+      }
+    },
     "counts": {
       "totalTypes": 1414,
       "totalPackages": 77,
@@ -2072,6 +2082,8 @@
           "isDatatypeProperty": true,
           "rangeIri": "http://www.w3.org/2001/XMLSchema#dateTime",
           "rangeLabel": "xsd:dateTime",
+          "isStatic": true,
+          "constantValue": "2022-07-04",
           "summary": "(const=2016-10-31) Form is YYYY-MM-DD for example for January 5, 2009 it is 2009-01-05."
         },
         {
@@ -2081,6 +2093,8 @@
           "isDatatypeProperty": true,
           "rangeIri": "http://www.w3.org/2001/XMLSchema#string",
           "rangeLabel": "xsd:string",
+          "isStatic": true,
+          "constantValue": "IEC61968CIM13v13b",
           "summary": "(const=IEC61968CIM13v09) Form is IEC61968CIMXXvYY[a-z] where XX is the major CIM package version and the YY is the minor version. For example IEC61968CIM10v17a. The letter on the version number indicates the changes are due to National Committee comments."
         }
       ]
@@ -39492,6 +39506,8 @@
           "isDatatypeProperty": true,
           "rangeIri": "http://www.w3.org/2001/XMLSchema#dateTime",
           "rangeLabel": "xsd:dateTime",
+          "isStatic": true,
+          "constantValue": "2020-08-24",
           "summary": "Form is YYYY-MM-DD for example for January 5, 2009 it is 2009-01-05."
         },
         {
@@ -39501,6 +39517,8 @@
           "isDatatypeProperty": true,
           "rangeIri": "http://www.w3.org/2001/XMLSchema#string",
           "rangeLabel": "xsd:string",
+          "isStatic": true,
+          "constantValue": "IEC61970CIM17v40",
           "summary": "Form is IEC61970CIMXXvYY where XX is the major CIM package version and the YY is the minor version. For example IEC61970CIM13v18."
         }
       ]
@@ -44280,6 +44298,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "W",
       "fields": []
     },
@@ -44296,6 +44315,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "WPers",
       "fields": []
     },
@@ -44312,6 +44332,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "WPerA",
       "fields": []
     },
@@ -44328,6 +44349,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "WPers",
       "fields": []
     },
@@ -44344,6 +44366,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "S",
       "fields": []
     },
@@ -44360,6 +44383,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "deg",
       "unitMultiplier": "none",
       "fields": []
@@ -44377,6 +44401,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "rad",
       "unitMultiplier": "none",
       "fields": []
@@ -44394,6 +44419,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "VA",
       "fields": []
     },
@@ -44410,6 +44436,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "m2",
       "fields": []
     },
@@ -44441,6 +44468,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "F",
       "fields": []
     },
@@ -44457,6 +44485,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "FPerm",
       "unitMultiplier": "none",
       "fields": []
@@ -44474,6 +44503,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:integer",
+      "unitType": "UnitSymbol",
       "unitSymbol": "none",
       "unitMultiplier": "none",
       "fields": []
@@ -44491,6 +44521,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "S",
       "fields": []
     },
@@ -44507,6 +44538,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "SPerm",
       "unitMultiplier": "none",
       "fields": []
@@ -44524,6 +44556,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "Currency",
       "fields": []
     },
     {
@@ -44539,6 +44572,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "Currency",
       "fields": []
     },
     {
@@ -44554,6 +44588,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "Currency",
       "fields": []
     },
     {
@@ -44569,6 +44604,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "Currency",
       "fields": []
     },
     {
@@ -45566,6 +45602,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "A",
       "fields": []
     },
@@ -45582,6 +45619,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "onePerHz",
       "unitMultiplier": "none",
       "fields": []
@@ -45718,6 +45756,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:decimal",
+      "unitType": "UnitSymbol",
       "fields": []
     },
     {
@@ -45733,6 +45772,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "m",
       "unitMultiplier": "none",
       "fields": []
@@ -45765,6 +45805,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "kgPerJ",
       "unitMultiplier": "none",
       "fields": []
@@ -45797,6 +45838,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "fields": []
     },
     {
@@ -45812,6 +45854,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "Hz",
       "fields": []
     },
@@ -45828,6 +45871,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "J",
       "fields": []
     },
@@ -45844,6 +45888,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "h",
       "unitMultiplier": "none",
       "fields": []
@@ -45861,6 +45906,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "ohm",
       "fields": []
     },
@@ -45877,6 +45923,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "H",
       "fields": []
     },
@@ -45893,6 +45940,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "HPerm",
       "unitMultiplier": "none",
       "fields": []
@@ -45925,6 +45973,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:integer",
+      "unitType": "UnitSymbol",
       "fields": []
     },
     {
@@ -45940,6 +45989,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "W",
       "unitMultiplier": "k",
       "fields": []
@@ -45957,6 +46007,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "m",
       "fields": []
     },
@@ -45973,6 +46024,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "G",
       "unitMultiplier": "k",
       "fields": []
@@ -45990,6 +46042,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "min",
       "unitMultiplier": "none",
       "fields": []
@@ -46007,6 +46060,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:decimal",
+      "unitType": "Currency",
       "fields": []
     },
     {
@@ -46074,6 +46128,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "none",
       "unitMultiplier": "none",
       "fields": []
@@ -46091,6 +46146,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "none",
       "unitMultiplier": "none",
       "fields": []
@@ -46108,6 +46164,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "Pa",
       "fields": []
     },
@@ -46124,6 +46181,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "ohm",
       "fields": []
     },
@@ -46140,6 +46198,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "ohmPerm",
       "unitMultiplier": "none",
       "fields": []
@@ -46157,6 +46216,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "VAr",
       "fields": []
     },
@@ -46173,6 +46233,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "Wh",
       "fields": []
     },
@@ -46189,6 +46250,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "ohm",
       "fields": []
     },
@@ -46205,6 +46267,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "ohmPerm",
       "unitMultiplier": "none",
       "fields": []
@@ -46222,6 +46285,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "Hz",
       "unitMultiplier": "none",
       "fields": []
@@ -46239,6 +46303,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "s",
       "unitMultiplier": "none",
       "fields": []
@@ -46256,6 +46321,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "mPers",
       "unitMultiplier": "none",
       "fields": []
@@ -46288,6 +46354,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:string",
+      "unitType": "UnitSymbol",
       "fields": []
     },
     {
@@ -46303,6 +46370,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "S",
       "fields": []
     },
@@ -46319,6 +46387,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "SPerm",
       "unitMultiplier": "none",
       "fields": []
@@ -46336,6 +46405,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "degC",
       "unitMultiplier": "none",
       "fields": []
@@ -47409,6 +47479,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "V",
       "fields": []
     },
@@ -47425,6 +47496,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "VPerVAr",
       "fields": []
     },
@@ -47441,6 +47513,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "m3",
       "fields": []
     },
@@ -47457,6 +47530,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "m3Pers",
       "unitMultiplier": "none",
       "fields": []
@@ -47474,6 +47548,7 @@
       "ancestors": [],
       "directSubclasses": [],
       "equivalentXsd": "xsd:float",
+      "unitType": "UnitSymbol",
       "unitSymbol": "m",
       "fields": []
     },

@@ -7,14 +7,14 @@
   - Canonical CIM term IRIs preserve the standard namespace `http://iec.ch/TC57/CIM100#`.
 - **`dotTC57`**
   - Copyright (c) Shawn Weekly, licensed under the MIT License (`https://github.com/s-o-w/dotTC57`).
-  - Source commit used for this export: `b72346e` (version `1.0.0`).
+  - Source commit used for this export: `87e9201` (version `1.1.0`; IEC 61970 `IEC61970CIM17v40` / `2020-08-24`, IEC 61968 `IEC61968CIM13v13b` / `2022-07-04`).
 
 ## Regenerating Hosted Ontologies
 
 ```bash
 # 1. Regenerate IEC 61970, IEC 61968, CIM100 umbrella, and cim-model.json from dotTC57
 dotnet run --project /path/to/dotTC57/dotTC57.OwlGenerator -c Release -- \
-  generate --out ./ontology --base-uri https://cimbology.com/ontology/ --version 1.0.0 --commit <sha>
+  generate --out ./ontology --base-uri https://cimbology.com/ontology/ --version 1.1.0 --commit <sha>
 
 # 2. Verify all hosted ontology files offline
 dotnet run --project /path/to/dotTC57/dotTC57.OwlGenerator -c Release -- \

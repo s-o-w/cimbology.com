@@ -410,6 +410,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.W" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#ActivePowerChangeRate">
     <rdfs:comment xml:lang="en">Rate of change of active power per time.</rdfs:comment>
@@ -419,6 +420,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.WPers" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#ActivePowerLimit">
     <rdfs:comment xml:lang="en">Limit on active power flow.</rdfs:comment>
@@ -450,6 +452,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.WPerA" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#ActivePowerPerFrequency">
     <rdfs:comment xml:lang="en">Active power variation with frequency.</rdfs:comment>
@@ -459,6 +462,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.WPers" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#Admittance">
     <rdfs:comment xml:lang="en">Ratio of current to voltage.</rdfs:comment>
@@ -468,6 +472,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.S" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#AirCompressor">
     <rdfs:comment xml:lang="en">Combustion turbine air compressor which is an integral part of a compressed air energy storage (CAES) plant.</rdfs:comment>
@@ -741,6 +746,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.deg" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#AngleRadians">
     <rdfs:comment xml:lang="en">Phase angle in radians.</rdfs:comment>
@@ -751,6 +757,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.rad" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#AnnotatedProjectDependency">
     <rdfs:comment xml:lang="en">Represents a dependency between project stages with annotation of dependency kind.</rdfs:comment>
@@ -789,6 +796,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.VA" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#ApparentPowerLimit">
     <rdfs:comment xml:lang="en">Apparent power limit.</rdfs:comment>
@@ -849,6 +857,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.m2" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#AssemblyDescription">
     <rdfs:comment xml:lang="en">A description for how to assemble model parts for a specific purpose.</rdfs:comment>
@@ -2074,6 +2083,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.F" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#CapacitancePerLength">
     <rdfs:comment xml:lang="en">Capacitance per unit of length.</rdfs:comment>
@@ -2084,6 +2094,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.FPerm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#ChangeSet">
     <rdfs:comment xml:lang="en">Represents a set of changes that can be applied in different scenarios. A given registered target object's MRID may only be referenced once by the change set members.</rdfs:comment>
@@ -2184,6 +2195,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.none" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#CogenerationPlant">
     <rdfs:comment xml:lang="en">A set of thermal generating units for the production of electrical energy and process steam (usually from the output of the steam turbines). The steam sendout is typically used for industrial purposes or for municipal heating and cooling.</rdfs:comment>
@@ -2431,6 +2443,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.S" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#ConductancePerLength">
     <rdfs:comment xml:lang="en">Real part of admittance per unit of length.</rdfs:comment>
@@ -2441,6 +2454,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.SPerm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#ConductingEquipment">
     <rdfs:comment xml:lang="en">The parts of the AC power system that are designed to carry current or that are conductively connected through terminals.</rdfs:comment>
@@ -2798,6 +2812,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#float" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#Currency" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#CostPerHeatUnit">
     <rdfs:comment xml:lang="en">Cost, in units of currency, per quantity of heat generated.</rdfs:comment>
@@ -2806,6 +2821,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#float" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#Currency" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#CostPerVolume">
     <rdfs:comment xml:lang="en">Cost per unit volume.</rdfs:comment>
@@ -2814,6 +2830,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#float" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#Currency" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#CostRate">
     <rdfs:comment xml:lang="en">Cost, in units of currency, per elapsed time.</rdfs:comment>
@@ -2822,6 +2839,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#float" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#Currency" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#CrossCompoundTurbineGovernorDynamics">
     <rdfs:comment xml:lang="en">Turbine-governor cross-compound function block whose behaviour is described by reference to a standard model or by definition of a user- defined model.</rdfs:comment>
@@ -4145,6 +4163,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.A" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#CurrentLimit">
     <rdfs:comment xml:lang="en">Operational limit on current.</rdfs:comment>
@@ -4819,6 +4838,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.onePerHz" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#DataSet">
     <rdfs:comment xml:lang="en">A generic container of a version of instance data.</rdfs:comment>
@@ -4973,6 +4993,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#decimal" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#Delay">
     <rdfs:comment xml:lang="en">All the measurements are filtered by a first lag element with a time constant TM.</rdfs:comment>
@@ -5606,6 +5627,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.m" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#DroopSignalFeedbackKind">
     <rdfs:comment xml:lang="en">Governor droop signal feedback source.</rdfs:comment>
@@ -5705,6 +5727,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.kgPerJ" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#EmissionAccount">
     <rdfs:comment xml:lang="en">Accounts for tracking emissions usage and credits for thermal generating units. A unit may have zero or more emission accounts, and will typically have one for tracking usage and one for tracking credits.</rdfs:comment>
@@ -14379,6 +14402,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#float" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#FossilFuel">
     <rdfs:comment xml:lang="en">The fossil fuel consumed by the non-nuclear thermal generating unit. For example, coal, oil, gas, etc. These are the specific fuels that the generating unit can consume.</rdfs:comment>
@@ -14714,6 +14738,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.Hz" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#FrequencyConverter">
     <rdfs:comment xml:lang="en">A device to convert from one frequency to another (e.g., frequency F1 to F2) comprises a pair of FrequencyConverter instances. One converts from F1 to DC, the other converts the DC to F2.</rdfs:comment>
@@ -22176,6 +22201,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.J" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#HeatRateCurve">
     <rdfs:comment xml:lang="en">Relationship between unit heat rate per active power (Y-axis) and unit output (X-axis). The heat input is from all fuels.</rdfs:comment>
@@ -22223,6 +22249,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.h" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#HydroEnergyConversionKind">
     <rdfs:comment xml:lang="en">Specifies the capability of the hydro generating unit to convert energy as a generator or pump.</rdfs:comment>
@@ -22919,6 +22946,7 @@
     <rdfs:isDefinedBy rdf:resource="https://cimbology.com/ontology/iec61970.ttl" />
     <rdfs:label xml:lang="en">Date</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
+    <cimdoc:constantValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020-08-24</cimdoc:constantValue>
   </owl:DatatypeProperty>
   <owl:DatatypeProperty rdf:about="http://iec.ch/TC57/CIM100#IEC61970CIMVersion.version">
     <rdfs:comment xml:lang="en">Form is IEC61970CIMXXvYY where XX is the major CIM package version and the YY is the minor version. For example IEC61970CIM13v18.</rdfs:comment>
@@ -22926,6 +22954,7 @@
     <rdfs:isDefinedBy rdf:resource="https://cimbology.com/ontology/iec61970.ttl" />
     <rdfs:label xml:lang="en">version</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    <cimdoc:constantValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970CIM17v40</cimdoc:constantValue>
   </owl:DatatypeProperty>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#IOPoint">
     <rdfs:comment xml:lang="en">The class describe a measurement or control value. The purpose is to enable having attributes and associations common for measurement and control.</rdfs:comment>
@@ -23186,6 +23215,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.ohm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#IncrementalDatasetArg">
     <rdfs:comment xml:lang="en">A generic model operation argument referencing an incremental change description.</rdfs:comment>
@@ -23240,6 +23270,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.H" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#InductancePerLength">
     <rdfs:comment xml:lang="en">Inductance per unit of length.</rdfs:comment>
@@ -23250,6 +23281,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.HPerm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#InflowForecast">
     <rdfs:comment xml:lang="en">Natural water inflow to a reservoir, usually forecasted from predicted rain and snowmelt. Typically in one hour increments for up to 10 days. The forecast is given in average cubic meters per second over the time increment.</rdfs:comment>
@@ -23367,6 +23399,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#integer" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#IrregularIntervalSchedule">
     <rdfs:comment xml:lang="en">The schedule has time points where the time between them varies.</rdfs:comment>
@@ -23439,6 +23472,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.W" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#Length">
     <rdfs:comment xml:lang="en">Unit of length. It shall be a positive value or zero.</rdfs:comment>
@@ -23448,6 +23482,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.m" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#LevelVsVolumeCurve">
     <rdfs:comment xml:lang="en">Relationship between reservoir volume and reservoir level. The volume is at the Y-axis and the reservoir level at the X-axis.</rdfs:comment>
@@ -24175,6 +24210,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.k" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.G" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#Measurement">
     <rdfs:comment xml:lang="en">A Measurement represents any measured, calculated or non-measured non- calculated quantity. Any piece of equipment may contain Measurements, e.g. a substation may have temperature measurements and door open indications, a transformer may have oil temperature and tank pressure measurements, a bay may contain a number of power flow measurements and a Breaker may contain a switch status measurement. The PSR - Measurement association is intended to capture this use of Measurement and is included in the naming hierarchy based on EquipmentContainer. The naming hierarchy typically has Measurements as leaves, e.g. Substation- VoltageLevel-Bay-Switch-Measurement. Some Measurements represent quantities related to a particular sensor location in the network, e.g. a voltage transformer (VT) or potential transformer (PT) at a busbar or a current transformer (CT) at the bar between a breaker and an isolator. The sensing position is not captured in the PSR - Measurement association. Instead it is captured by the Measurement - Terminal association that is used to define the sensing location in the network topology. The location is defined by the connection of the Terminal to ConductingEquipment. If both a Terminal and PSR are associated, and the PSR is of type ConductingEquipment, the associated Terminal should belong to that ConductingEquipment instance. When the sensor location is needed both Measurement-PSR and Measurement- Terminal are used. The Measurement-Terminal association is never used alone.</rdfs:comment>
@@ -24432,6 +24468,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.min" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#ModelAuthority">
     <rdfs:comment xml:lang="en">A Modeling Authority is an entity responsible for supplying and maintaining the data defining a specific set of objects in a network model.</rdfs:comment>
@@ -24619,6 +24656,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#decimal" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#Currency" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#MonthDay">
     <rdfs:comment xml:lang="en">MonthDay format as "--mm-dd", which conforms with XSD data type gMonthDay.</rdfs:comment>
@@ -26109,6 +26147,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.none" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#PWRSteamSupply">
     <rdfs:comment xml:lang="en">Pressurized water reactor used as a steam supply to a steam turbine.</rdfs:comment>
@@ -26289,6 +26328,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.none" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#PerLengthDCLineParameter">
     <rdfs:comment xml:lang="en">Common type for per-length electrical catalogues describing DC line parameters.</rdfs:comment>
@@ -27746,6 +27786,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.Pa" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#PrimeMover">
     <rdfs:comment xml:lang="en">The machine used to develop mechanical energy used to drive a generator.</rdfs:comment>
@@ -31131,6 +31172,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.ohm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#ReactancePerLength">
     <rdfs:comment xml:lang="en">Reactance (imaginary part of impedance) per unit of length, at rated frequency.</rdfs:comment>
@@ -31141,6 +31183,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.ohmPerm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#ReactiveCapabilityCurve">
     <rdfs:comment xml:lang="en">Reactive power rating envelope versus the synchronous machine's active power, in both the generating and motoring modes. For each active power value there is a corresponding high and low reactive power limit value. Typically there will be a separate curve for each coolant condition, such as hydrogen pressure. The Y1 axis values represent reactive minimum and the Y2 axis values represent reactive maximum.</rdfs:comment>
@@ -31193,6 +31236,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.VAr" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#RealEnergy">
     <rdfs:comment xml:lang="en">Real electrical energy.</rdfs:comment>
@@ -31202,6 +31246,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.Wh" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#RecloseSequence">
     <rdfs:comment xml:lang="en">A reclose sequence (open and close) is defined for each possible reclosure of a breaker.</rdfs:comment>
@@ -31909,6 +31954,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.ohm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#ResistancePerLength">
     <rdfs:comment xml:lang="en">Resistance (real part of impedance) per unit of length.</rdfs:comment>
@@ -31919,6 +31965,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.ohmPerm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#RotatingMachine">
     <rdfs:comment xml:lang="en">A rotating machine which may be used as a generator or motor.</rdfs:comment>
@@ -32029,6 +32076,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.Hz" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#RotorKind">
     <rdfs:comment xml:lang="en">Type of rotor on physical machine.</rdfs:comment>
@@ -32232,6 +32280,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.s" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#Sectionaliser">
     <rdfs:comment xml:lang="en">Automatic switch that will lock open to isolate a faulted section. It may, or may not, have load breaking capability. Its primary purpose is to provide fault sectionalising at locations where the fault current is either too high, or too low, for proper coordination of fuses.</rdfs:comment>
@@ -32628,6 +32677,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.mPers" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#Stage">
     <rdfs:comment xml:lang="en">Stage of a remedial action scheme.</rdfs:comment>
@@ -33128,6 +33178,7 @@
     <owl:equivalentClass rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#SubGeographicalRegion">
     <rdfs:comment xml:lang="en">A subset of a geographical region of a power system network model.</rdfs:comment>
@@ -33234,6 +33285,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.S" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#SusceptancePerLength">
     <rdfs:comment xml:lang="en">Imaginary part of admittance per unit of length.</rdfs:comment>
@@ -33244,6 +33296,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.SPerm" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#SvInjection">
     <rdfs:comment xml:lang="en">The SvInjection reports the calculated bus injection minus the sum of the terminal flows. The terminal flow is positive out from the bus (load sign convention) and bus injection has positive flow into the bus. SvInjection may have the remainder after state estimation or slack after power flow calculation.</rdfs:comment>
@@ -34528,6 +34581,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.degC" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#TemperatureDependentLimitPoint">
     <rdfs:comment xml:lang="en">A point on a table of limit verses temperature.</rdfs:comment>
@@ -37358,6 +37412,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.V" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#VoltageAdjusterDynamics">
     <rdfs:comment xml:lang="en">Voltage adjuster function block whose behaviour is described by reference to a standard model or by definition of a user-defined model.</rdfs:comment>
@@ -37493,6 +37548,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.VPerVAr" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#Volume">
     <rdfs:comment xml:lang="en">Volume.</rdfs:comment>
@@ -37502,6 +37558,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.m3" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <rdfs:Datatype rdf:about="http://iec.ch/TC57/CIM100#VolumeFlowRate">
     <rdfs:comment xml:lang="en">Volume per time.</rdfs:comment>
@@ -37512,6 +37569,7 @@
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitMultiplier rdf:resource="http://iec.ch/TC57/CIM100#UnitMultiplier.none" />
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.m3Pers" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#VsCapabilityCurve">
     <rdfs:comment xml:lang="en">The P-Q capability curve for a voltage source converter, with P on X-axis and Qmin and Qmax on Y1-axis and Y2-axis.</rdfs:comment>
@@ -37728,6 +37786,7 @@
     <cimdoc:cimPackage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970.Base.Domain</cimdoc:cimPackage>
     <cimdoc:packageTier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Normative</cimdoc:packageTier>
     <cimdoc:unitSymbol rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol.m" />
+    <cimdoc:unitType rdf:resource="http://iec.ch/TC57/CIM100#UnitSymbol" />
   </rdfs:Datatype>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#WaveTrap">
     <rdfs:comment xml:lang="en">Line traps are devices that impede high frequency power line carrier signals yet present a negligible impedance at the main power frequency.</rdfs:comment>
@@ -39882,6 +39941,18 @@
     <rdfs:comment xml:lang="en">Dot-separated IEC TC57 package path (e.g. IEC61970.Base.Wires).</rdfs:comment>
     <rdfs:label xml:lang="en">CIM Package</rdfs:label>
   </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#cimVersion">
+    <rdfs:comment xml:lang="en">Reflected IEC CIM version string from the dotTC57 model (e.g. IEC61970CIM17v40).</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Model Version</rdfs:label>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#cimVersionDate">
+    <rdfs:comment xml:lang="en">Reflected IEC CIM version date from the dotTC57 model (YYYY-MM-DD).</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Model Version Date</rdfs:label>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#constantValue">
+    <rdfs:comment xml:lang="en">Reflected static readonly constant value defined on a CIM metadata attribute.</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Constant Value</rdfs:label>
+  </owl:AnnotationProperty>
   <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#enumCode">
     <rdfs:comment xml:lang="en">Integer enumeration value defined in IEC CIM / dotTC57.</rdfs:comment>
     <rdfs:label xml:lang="en">CIM Enumeration Code</rdfs:label>
@@ -39898,12 +39969,18 @@
     <rdfs:comment xml:lang="en">Fixed IEC CIM UnitSymbol individual associated with a CIM quantity datatype.</rdfs:comment>
     <rdfs:label xml:lang="en">CIM Unit Symbol</rdfs:label>
   </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#unitType">
+    <rdfs:comment xml:lang="en">CIM enumeration class specifying the unit domain of a quantity datatype (e.g. cim:UnitSymbol or cim:Currency).</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Unit Type</rdfs:label>
+  </owl:AnnotationProperty>
   <owl:Ontology rdf:about="https://cimbology.com/ontology/iec61970.ttl">
     <dcterms:description xml:lang="en">OWL 2 / RDF-compatible ontology for IEC 61970 generated from dotTC57 (IEC TC57 CIM100). Preserves canonical http://iec.ch/TC57/CIM100# term IRIs.</dcterms:description>
     <dcterms:license rdf:resource="https://opensource.org/licenses/MIT" />
     <dcterms:source rdf:resource="https://github.com/s-o-w/dotTC57" />
     <rdfs:label xml:lang="en">IEC 61970 CIM100 Ontology (dotTC57)</rdfs:label>
-    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0+git.b72346e</owl:versionInfo>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.1.0+git.87e9201</owl:versionInfo>
+    <cimdoc:cimVersion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61970CIM17v40</cimdoc:cimVersion>
+    <cimdoc:cimVersionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2020-08-24</cimdoc:cimVersionDate>
   </owl:Ontology>
   <owl:Class rdf:nodeID="oneOfClass_AnalogToDigitalLogicKind">
     <owl:oneOf rdf:parseType="Resource">

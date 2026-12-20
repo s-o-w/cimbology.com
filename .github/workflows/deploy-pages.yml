@@ -69,6 +69,16 @@ jobs:
             "_site/research/why-cim-matters/index.html" \
             "_site/research/cimbology-graphrag/index.html" \
             "_site/research/dottc57/index.html" \
+            "_site/research/ask-cim/index.html" \
+            "_site/research/cim-bench/index.html" \
+            "_site/research/cim-across-the-grid/index.html" \
+            "_site/research/cim-patterns/index.html" \
+            "_site/research/cim-sparql-cookbook/index.html" \
+            "_site/skills/ask-cim/SKILL.md" \
+            "_site/skills/ask-cim/scripts/ask_cim.py" \
+            "_site/benchmarks/cim-bench/cim-bench-v1.json" \
+            "_site/benchmarks/cim-bench/cim_bench.py" \
+            "_site/benchmarks/cim-bench/results-v1.json" \
             "_site/research/ai-and-engineering/index.html" \
             "_site/why-cim-matters.html" \
             "_site/dotTC57.html" \
