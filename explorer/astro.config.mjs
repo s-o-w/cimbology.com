@@ -145,6 +145,7 @@ export default defineConfig({
             { label: 'Why IEC CIM Matters', slug: 'research/why-cim-matters' },
             { label: 'CIMBOLOGY GraphRAG Research', slug: 'research/cimbology-graphrag' },
             { label: 'dotTC57 Open-Source Library', slug: 'research/dottc57' },
+            { label: 'ask-cim Open-Source Skill', slug: 'research/ask-cim' },
             { label: 'Graph-Grounded AI', slug: 'research/ai-and-engineering' },
             { label: 'Timeline', slug: 'research/timeline', attrs: { class: 'cimbology-sidebar-sep' } },
             { label: 'About Shawn Weekly', slug: 'about' },

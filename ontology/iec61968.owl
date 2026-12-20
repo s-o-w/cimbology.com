@@ -10602,6 +10602,7 @@
     <rdfs:isDefinedBy rdf:resource="https://cimbology.com/ontology/iec61968.ttl" />
     <rdfs:label xml:lang="en">date</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
+    <cimdoc:constantValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2022-07-04</cimdoc:constantValue>
   </owl:DatatypeProperty>
   <owl:DatatypeProperty rdf:about="http://iec.ch/TC57/CIM100#IEC61968CIMVersion.version">
     <rdfs:comment xml:lang="en">(const=IEC61968CIM13v09) Form is IEC61968CIMXXvYY[a-z] where XX is the major CIM package version and the YY is the minor version. For example IEC61968CIM10v17a. The letter on the version number indicates the changes are due to National Committee comments.</rdfs:comment>
@@ -10609,6 +10610,7 @@
     <rdfs:isDefinedBy rdf:resource="https://cimbology.com/ontology/iec61968.ttl" />
     <rdfs:label xml:lang="en">version</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    <cimdoc:constantValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61968CIM13v13b</cimdoc:constantValue>
   </owl:DatatypeProperty>
   <owl:Class rdf:about="http://iec.ch/TC57/CIM100#IECStandard">
     <rdfs:comment xml:lang="en">Standard published by IEC (International Electrotechnical Commission).</rdfs:comment>
@@ -26328,6 +26330,18 @@
     <rdfs:comment xml:lang="en">Dot-separated IEC TC57 package path (e.g. IEC61970.Base.Wires).</rdfs:comment>
     <rdfs:label xml:lang="en">CIM Package</rdfs:label>
   </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#cimVersion">
+    <rdfs:comment xml:lang="en">Reflected IEC CIM version string from the dotTC57 model (e.g. IEC61970CIM17v40).</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Model Version</rdfs:label>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#cimVersionDate">
+    <rdfs:comment xml:lang="en">Reflected IEC CIM version date from the dotTC57 model (YYYY-MM-DD).</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Model Version Date</rdfs:label>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#constantValue">
+    <rdfs:comment xml:lang="en">Reflected static readonly constant value defined on a CIM metadata attribute.</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Constant Value</rdfs:label>
+  </owl:AnnotationProperty>
   <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#enumCode">
     <rdfs:comment xml:lang="en">Integer enumeration value defined in IEC CIM / dotTC57.</rdfs:comment>
     <rdfs:label xml:lang="en">CIM Enumeration Code</rdfs:label>
@@ -26344,13 +26358,19 @@
     <rdfs:comment xml:lang="en">Fixed IEC CIM UnitSymbol individual associated with a CIM quantity datatype.</rdfs:comment>
     <rdfs:label xml:lang="en">CIM Unit Symbol</rdfs:label>
   </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://cimbology.com/ontology/cimdoc#unitType">
+    <rdfs:comment xml:lang="en">CIM enumeration class specifying the unit domain of a quantity datatype (e.g. cim:UnitSymbol or cim:Currency).</rdfs:comment>
+    <rdfs:label xml:lang="en">CIM Unit Type</rdfs:label>
+  </owl:AnnotationProperty>
   <owl:Ontology rdf:about="https://cimbology.com/ontology/iec61968.ttl">
     <dcterms:description xml:lang="en">OWL 2 / RDF-compatible ontology for IEC 61968 generated from dotTC57 (IEC TC57 CIM100). Preserves canonical http://iec.ch/TC57/CIM100# term IRIs.</dcterms:description>
     <dcterms:license rdf:resource="https://opensource.org/licenses/MIT" />
     <dcterms:source rdf:resource="https://github.com/s-o-w/dotTC57" />
     <rdfs:label xml:lang="en">IEC 61968 CIM100 Ontology (dotTC57)</rdfs:label>
     <owl:imports rdf:resource="https://cimbology.com/ontology/iec61970.ttl" />
-    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0+git.b72346e</owl:versionInfo>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.1.0+git.87e9201</owl:versionInfo>
+    <cimdoc:cimVersion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IEC61968CIM13v13b</cimdoc:cimVersion>
+    <cimdoc:cimVersionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-07-04</cimdoc:cimVersionDate>
   </owl:Ontology>
   <owl:Class rdf:nodeID="oneOfClass_AccumulationKind">
     <owl:oneOf rdf:parseType="Resource">

@@ -67074,6 +67074,11 @@
       {
         "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#constantValue": [
+      {
+        "@value": "2022-07-04"
+      }
     ]
   },
   {
@@ -67106,6 +67111,11 @@
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#constantValue": [
+      {
+        "@value": "IEC61968CIM13v13b"
       }
     ]
   },
@@ -138830,6 +138840,60 @@
     ]
   },
   {
+    "@id": "https://cimbology.com/ontology/cimdoc#cimVersion",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reflected IEC CIM version string from the dotTC57 model (e.g. IEC61970CIM17v40).",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Model Version",
+        "@language": "en"
+      }
+    ]
+  },
+  {
+    "@id": "https://cimbology.com/ontology/cimdoc#cimVersionDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reflected IEC CIM version date from the dotTC57 model (YYYY-MM-DD).",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Model Version Date",
+        "@language": "en"
+      }
+    ]
+  },
+  {
+    "@id": "https://cimbology.com/ontology/cimdoc#constantValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reflected static readonly constant value defined on a CIM metadata attribute.",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Constant Value",
+        "@language": "en"
+      }
+    ]
+  },
+  {
     "@id": "https://cimbology.com/ontology/cimdoc#enumCode",
     "@type": [
       "http://www.w3.org/2002/07/owl#AnnotationProperty"
@@ -138902,6 +138966,24 @@
     ]
   },
   {
+    "@id": "https://cimbology.com/ontology/cimdoc#unitType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "CIM enumeration class specifying the unit domain of a quantity datatype (e.g. cim:UnitSymbol or cim:Currency).",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Unit Type",
+        "@language": "en"
+      }
+    ]
+  },
+  {
     "@id": "https://cimbology.com/ontology/iec61968.ttl",
     "@type": [
       "http://www.w3.org/2002/07/owl#Ontology"
@@ -138935,7 +139017,18 @@
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.0.0\u002Bgit.b72346e"
+        "@value": "1.1.0\u002Bgit.87e9201"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#cimVersion": [
+      {
+        "@value": "IEC61968CIM13v13b"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#cimVersionDate": [
+      {
+        "@value": "2022-07-04",
+        "@type": "http://www.w3.org/2001/XMLSchema#date"
       }
     ]
   }

@@ -359,7 +359,8 @@ cim:ActivePower a rdfs:Datatype;
                 owl:equivalentClass xsd:float;
                 cimdoc:cimPackage "IEC61970.Base.Domain";
                 cimdoc:packageTier "Normative";
-                cimdoc:unitSymbol cim:UnitSymbol.W.
+                cimdoc:unitSymbol cim:UnitSymbol.W;
+                cimdoc:unitType cim:UnitSymbol.
 cim:ActivePowerChangeRate a rdfs:Datatype;
                           rdfs:comment "Rate of change of active power per time."@en;
                           rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -367,7 +368,8 @@ cim:ActivePowerChangeRate a rdfs:Datatype;
                           owl:equivalentClass xsd:float;
                           cimdoc:cimPackage "IEC61970.Base.Domain";
                           cimdoc:packageTier "Normative";
-                          cimdoc:unitSymbol cim:UnitSymbol.WPers.
+                          cimdoc:unitSymbol cim:UnitSymbol.WPers;
+                          cimdoc:unitType cim:UnitSymbol.
 cim:ActivePowerLimit a owl:Class;
                      rdfs:comment "Limit on active power flow."@en;
                      rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -394,7 +396,8 @@ cim:ActivePowerPerCurrentFlow a rdfs:Datatype;
                               owl:equivalentClass xsd:float;
                               cimdoc:cimPackage "IEC61970.Base.Domain";
                               cimdoc:packageTier "Normative";
-                              cimdoc:unitSymbol cim:UnitSymbol.WPerA.
+                              cimdoc:unitSymbol cim:UnitSymbol.WPerA;
+                              cimdoc:unitType cim:UnitSymbol.
 cim:ActivePowerPerFrequency a rdfs:Datatype;
                             rdfs:comment "Active power variation with frequency."@en;
                             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -402,7 +405,8 @@ cim:ActivePowerPerFrequency a rdfs:Datatype;
                             owl:equivalentClass xsd:float;
                             cimdoc:cimPackage "IEC61970.Base.Domain";
                             cimdoc:packageTier "Normative";
-                            cimdoc:unitSymbol cim:UnitSymbol.WPers.
+                            cimdoc:unitSymbol cim:UnitSymbol.WPers;
+                            cimdoc:unitType cim:UnitSymbol.
 cim:Admittance a rdfs:Datatype;
                rdfs:comment "Ratio of current to voltage."@en;
                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -410,7 +414,8 @@ cim:Admittance a rdfs:Datatype;
                owl:equivalentClass xsd:float;
                cimdoc:cimPackage "IEC61970.Base.Domain";
                cimdoc:packageTier "Normative";
-               cimdoc:unitSymbol cim:UnitSymbol.S.
+               cimdoc:unitSymbol cim:UnitSymbol.S;
+               cimdoc:unitType cim:UnitSymbol.
 cim:AirCompressor a owl:Class;
                   rdfs:comment "Combustion turbine air compressor which is an integral part of a compressed air energy storage (CAES) plant."@en;
                   rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -652,7 +657,8 @@ cim:AngleDegrees a rdfs:Datatype;
                  cimdoc:cimPackage "IEC61970.Base.Domain";
                  cimdoc:packageTier "Normative";
                  cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                 cimdoc:unitSymbol cim:UnitSymbol.deg.
+                 cimdoc:unitSymbol cim:UnitSymbol.deg;
+                 cimdoc:unitType cim:UnitSymbol.
 cim:AngleRadians a rdfs:Datatype;
                  rdfs:comment "Phase angle in radians."@en;
                  rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -661,7 +667,8 @@ cim:AngleRadians a rdfs:Datatype;
                  cimdoc:cimPackage "IEC61970.Base.Domain";
                  cimdoc:packageTier "Normative";
                  cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                 cimdoc:unitSymbol cim:UnitSymbol.rad.
+                 cimdoc:unitSymbol cim:UnitSymbol.rad;
+                 cimdoc:unitType cim:UnitSymbol.
 cim:AnnotatedProjectDependency a owl:Class;
                                rdfs:comment "Represents a dependency between project stages with annotation of dependency kind."@en;
                                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -694,7 +701,8 @@ cim:ApparentPower a rdfs:Datatype;
                   owl:equivalentClass xsd:float;
                   cimdoc:cimPackage "IEC61970.Base.Domain";
                   cimdoc:packageTier "Normative";
-                  cimdoc:unitSymbol cim:UnitSymbol.VA.
+                  cimdoc:unitSymbol cim:UnitSymbol.VA;
+                  cimdoc:unitType cim:UnitSymbol.
 cim:ApparentPowerLimit a owl:Class;
                        rdfs:comment "Apparent power limit."@en;
                        rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -749,7 +757,8 @@ cim:Area a rdfs:Datatype;
          owl:equivalentClass xsd:float;
          cimdoc:cimPackage "IEC61970.Base.Domain";
          cimdoc:packageTier "Normative";
-         cimdoc:unitSymbol cim:UnitSymbol.m2.
+         cimdoc:unitSymbol cim:UnitSymbol.m2;
+         cimdoc:unitType cim:UnitSymbol.
 cim:AssemblyDescription a owl:Class;
                         rdfs:comment "A description for how to assemble model parts for a specific purpose."@en;
                         rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -1825,7 +1834,8 @@ cim:Capacitance a rdfs:Datatype;
                 owl:equivalentClass xsd:float;
                 cimdoc:cimPackage "IEC61970.Base.Domain";
                 cimdoc:packageTier "Normative";
-                cimdoc:unitSymbol cim:UnitSymbol.F.
+                cimdoc:unitSymbol cim:UnitSymbol.F;
+                cimdoc:unitType cim:UnitSymbol.
 cim:CapacitancePerLength a rdfs:Datatype;
                          rdfs:comment "Capacitance per unit of length."@en;
                          rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -1834,7 +1844,8 @@ cim:CapacitancePerLength a rdfs:Datatype;
                          cimdoc:cimPackage "IEC61970.Base.Domain";
                          cimdoc:packageTier "Normative";
                          cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                         cimdoc:unitSymbol cim:UnitSymbol.FPerm.
+                         cimdoc:unitSymbol cim:UnitSymbol.FPerm;
+                         cimdoc:unitType cim:UnitSymbol.
 cim:ChangeSet a owl:Class;
               rdfs:comment "Represents a set of changes that can be applied in different scenarios. A given registered target object's MRID may only be referenced once by the change set members."@en;
               rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -1920,7 +1931,8 @@ cim:Classification a rdfs:Datatype;
                    cimdoc:cimPackage "IEC61970.Base.Domain";
                    cimdoc:packageTier "Normative";
                    cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                   cimdoc:unitSymbol cim:UnitSymbol.none.
+                   cimdoc:unitSymbol cim:UnitSymbol.none;
+                   cimdoc:unitType cim:UnitSymbol.
 cim:CogenerationPlant a owl:Class;
                       rdfs:comment "A set of thermal generating units for the production of electrical energy and process steam (usually from the output of the steam turbines). The steam sendout is typically used for industrial purposes or for municipal heating and cooling."@en;
                       rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -2133,7 +2145,8 @@ cim:Conductance a rdfs:Datatype;
                 owl:equivalentClass xsd:float;
                 cimdoc:cimPackage "IEC61970.Base.Domain";
                 cimdoc:packageTier "Normative";
-                cimdoc:unitSymbol cim:UnitSymbol.S.
+                cimdoc:unitSymbol cim:UnitSymbol.S;
+                cimdoc:unitType cim:UnitSymbol.
 cim:ConductancePerLength a rdfs:Datatype;
                          rdfs:comment "Real part of admittance per unit of length."@en;
                          rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -2142,7 +2155,8 @@ cim:ConductancePerLength a rdfs:Datatype;
                          cimdoc:cimPackage "IEC61970.Base.Domain";
                          cimdoc:packageTier "Normative";
                          cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                         cimdoc:unitSymbol cim:UnitSymbol.SPerm.
+                         cimdoc:unitSymbol cim:UnitSymbol.SPerm;
+                         cimdoc:unitType cim:UnitSymbol.
 cim:ConductingEquipment a owl:Class;
                         rdfs:comment "The parts of the AC power system that are designed to carry current or that are conductively connected through terminals."@en;
                         rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -2458,28 +2472,32 @@ cim:CostPerEnergyUnit a rdfs:Datatype;
                       rdfs:label "CostPerEnergyUnit"@en;
                       owl:equivalentClass xsd:float;
                       cimdoc:cimPackage "IEC61970.Base.Domain";
-                      cimdoc:packageTier "Normative".
+                      cimdoc:packageTier "Normative";
+                      cimdoc:unitType cim:Currency.
 cim:CostPerHeatUnit a rdfs:Datatype;
                     rdfs:comment "Cost, in units of currency, per quantity of heat generated."@en;
                     rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
                     rdfs:label "CostPerHeatUnit"@en;
                     owl:equivalentClass xsd:float;
                     cimdoc:cimPackage "IEC61970.Base.Domain";
-                    cimdoc:packageTier "Normative".
+                    cimdoc:packageTier "Normative";
+                    cimdoc:unitType cim:Currency.
 cim:CostPerVolume a rdfs:Datatype;
                   rdfs:comment "Cost per unit volume."@en;
                   rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
                   rdfs:label "CostPerVolume"@en;
                   owl:equivalentClass xsd:float;
                   cimdoc:cimPackage "IEC61970.Base.Domain";
-                  cimdoc:packageTier "Normative".
+                  cimdoc:packageTier "Normative";
+                  cimdoc:unitType cim:Currency.
 cim:CostRate a rdfs:Datatype;
              rdfs:comment "Cost, in units of currency, per elapsed time."@en;
              rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
              rdfs:label "CostRate"@en;
              owl:equivalentClass xsd:float;
              cimdoc:cimPackage "IEC61970.Base.Domain";
-             cimdoc:packageTier "Normative".
+             cimdoc:packageTier "Normative";
+             cimdoc:unitType cim:Currency.
 cim:CrossCompoundTurbineGovernorDynamics a owl:Class;
                                          rdfs:comment "Turbine-governor cross-compound function block whose behaviour is described by reference to a standard model or by definition of a user- defined model."@en;
                                          rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -3780,7 +3798,8 @@ cim:CurrentFlow a rdfs:Datatype;
                 owl:equivalentClass xsd:float;
                 cimdoc:cimPackage "IEC61970.Base.Domain";
                 cimdoc:packageTier "Normative";
-                cimdoc:unitSymbol cim:UnitSymbol.A.
+                cimdoc:unitSymbol cim:UnitSymbol.A;
+                cimdoc:unitType cim:UnitSymbol.
 cim:CurrentLimit a owl:Class;
                  rdfs:comment "Operational limit on current."@en;
                  rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -4370,7 +4389,8 @@ cim:Damping a rdfs:Datatype;
             cimdoc:cimPackage "IEC61970.Base.Domain";
             cimdoc:packageTier "Normative";
             cimdoc:unitMultiplier cim:UnitMultiplier.none;
-            cimdoc:unitSymbol cim:UnitSymbol.onePerHz.
+            cimdoc:unitSymbol cim:UnitSymbol.onePerHz;
+            cimdoc:unitType cim:UnitSymbol.
 cim:DataSet a owl:Class;
             rdfs:comment "A generic container of a version of instance data."@en;
             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -4503,7 +4523,8 @@ cim:DecimalQuantity a rdfs:Datatype;
                     rdfs:label "DecimalQuantity"@en;
                     owl:equivalentClass xsd:decimal;
                     cimdoc:cimPackage "IEC61970.Base.Domain";
-                    cimdoc:packageTier "Normative".
+                    cimdoc:packageTier "Normative";
+                    cimdoc:unitType cim:UnitSymbol.
 cim:Delay a owl:Class;
           rdfs:comment "All the measurements are filtered by a first lag element with a time constant TM."@en;
           rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -5050,7 +5071,8 @@ cim:Displacement a rdfs:Datatype;
                  cimdoc:cimPackage "IEC61970.Base.Domain";
                  cimdoc:packageTier "Normative";
                  cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                 cimdoc:unitSymbol cim:UnitSymbol.m.
+                 cimdoc:unitSymbol cim:UnitSymbol.m;
+                 cimdoc:unitType cim:UnitSymbol.
 cim:DroopSignalFeedbackKind a owl:Class;
                             rdfs:comment "Governor droop signal feedback source."@en;
                             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -5140,7 +5162,8 @@ cim:Emission a rdfs:Datatype;
              cimdoc:cimPackage "IEC61970.Base.Domain";
              cimdoc:packageTier "Normative";
              cimdoc:unitMultiplier cim:UnitMultiplier.none;
-             cimdoc:unitSymbol cim:UnitSymbol.kgPerJ.
+             cimdoc:unitSymbol cim:UnitSymbol.kgPerJ;
+             cimdoc:unitType cim:UnitSymbol.
 cim:EmissionAccount a owl:Class;
                     rdfs:comment "Accounts for tracking emissions usage and credits for thermal generating units. A unit may have zero or more emission accounts, and will typically have one for tracking usage and one for tracking credits."@en;
                     rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -12619,7 +12642,8 @@ cim:FloatQuantity a rdfs:Datatype;
                   rdfs:label "FloatQuantity"@en;
                   owl:equivalentClass xsd:float;
                   cimdoc:cimPackage "IEC61970.Base.Domain";
-                  cimdoc:packageTier "Normative".
+                  cimdoc:packageTier "Normative";
+                  cimdoc:unitType cim:UnitSymbol.
 cim:FossilFuel a owl:Class;
                rdfs:comment "The fossil fuel consumed by the non-nuclear thermal generating unit. For example, coal, oil, gas, etc. These are the specific fuels that the generating unit can consume."@en;
                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -12910,7 +12934,8 @@ cim:Frequency a rdfs:Datatype;
               owl:equivalentClass xsd:float;
               cimdoc:cimPackage "IEC61970.Base.Domain";
               cimdoc:packageTier "Normative";
-              cimdoc:unitSymbol cim:UnitSymbol.Hz.
+              cimdoc:unitSymbol cim:UnitSymbol.Hz;
+              cimdoc:unitType cim:UnitSymbol.
 cim:FrequencyConverter a owl:Class;
                        rdfs:comment "A device to convert from one frequency to another (e.g., frequency F1 to F2) comprises a pair of FrequencyConverter instances. One converts from F1 to DC, the other converts the DC to F2."@en;
                        rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -19342,7 +19367,8 @@ cim:HeatRate a rdfs:Datatype;
              owl:equivalentClass xsd:float;
              cimdoc:cimPackage "IEC61970.Base.Domain";
              cimdoc:packageTier "Normative";
-             cimdoc:unitSymbol cim:UnitSymbol.J.
+             cimdoc:unitSymbol cim:UnitSymbol.J;
+             cimdoc:unitType cim:UnitSymbol.
 cim:HeatRateCurve a owl:Class;
                   rdfs:comment "Relationship between unit heat rate per active power (Y-axis) and unit output (X-axis). The heat input is from all fuels."@en;
                   rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -19383,7 +19409,8 @@ cim:Hours a rdfs:Datatype;
           cimdoc:cimPackage "IEC61970.Base.Domain";
           cimdoc:packageTier "Normative";
           cimdoc:unitMultiplier cim:UnitMultiplier.none;
-          cimdoc:unitSymbol cim:UnitSymbol.h.
+          cimdoc:unitSymbol cim:UnitSymbol.h;
+          cimdoc:unitType cim:UnitSymbol.
 cim:HydroEnergyConversionKind a owl:Class;
                               rdfs:comment "Specifies the capability of the hydro generating unit to convert energy as a generator or pump."@en;
                               rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20005,13 +20032,15 @@ cim:IEC61970CIMVersion.Date a owl:DatatypeProperty;
                             rdfs:domain cim:IEC61970CIMVersion;
                             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
                             rdfs:label "Date"@en;
-                            rdfs:range xsd:dateTime.
+                            rdfs:range xsd:dateTime;
+                            cimdoc:constantValue "2020-08-24".
 cim:IEC61970CIMVersion.version a owl:DatatypeProperty;
                                rdfs:comment "Form is IEC61970CIMXXvYY where XX is the major CIM package version and the YY is the minor version. For example IEC61970CIM13v18."@en;
                                rdfs:domain cim:IEC61970CIMVersion;
                                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
                                rdfs:label "version"@en;
-                               rdfs:range xsd:string.
+                               rdfs:range xsd:string;
+                               cimdoc:constantValue "IEC61970CIM17v40".
 cim:IOPoint a owl:Class;
             rdfs:comment "The class describe a measurement or control value. The purpose is to enable having attributes and associations common for measurement and control."@en;
             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20240,7 +20269,8 @@ cim:Impedance a rdfs:Datatype;
               owl:equivalentClass xsd:float;
               cimdoc:cimPackage "IEC61970.Base.Domain";
               cimdoc:packageTier "Normative";
-              cimdoc:unitSymbol cim:UnitSymbol.ohm.
+              cimdoc:unitSymbol cim:UnitSymbol.ohm;
+              cimdoc:unitType cim:UnitSymbol.
 cim:IncrementalDatasetArg a owl:Class;
                           rdfs:comment "A generic model operation argument referencing an incremental change description."@en;
                           rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20287,7 +20317,8 @@ cim:Inductance a rdfs:Datatype;
                owl:equivalentClass xsd:float;
                cimdoc:cimPackage "IEC61970.Base.Domain";
                cimdoc:packageTier "Normative";
-               cimdoc:unitSymbol cim:UnitSymbol.H.
+               cimdoc:unitSymbol cim:UnitSymbol.H;
+               cimdoc:unitType cim:UnitSymbol.
 cim:InductancePerLength a rdfs:Datatype;
                         rdfs:comment "Inductance per unit of length."@en;
                         rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20296,7 +20327,8 @@ cim:InductancePerLength a rdfs:Datatype;
                         cimdoc:cimPackage "IEC61970.Base.Domain";
                         cimdoc:packageTier "Normative";
                         cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                        cimdoc:unitSymbol cim:UnitSymbol.HPerm.
+                        cimdoc:unitSymbol cim:UnitSymbol.HPerm;
+                        cimdoc:unitType cim:UnitSymbol.
 cim:InflowForecast a owl:Class;
                    rdfs:comment "Natural water inflow to a reservoir, usually forecasted from predicted rain and snowmelt. Typically in one hour increments for up to 10 days. The forecast is given in average cubic meters per second over the time increment."@en;
                    rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20408,7 +20440,8 @@ cim:IntegerQuantity a rdfs:Datatype;
                     rdfs:label "IntegerQuantity"@en;
                     owl:equivalentClass xsd:integer;
                     cimdoc:cimPackage "IEC61970.Base.Domain";
-                    cimdoc:packageTier "Normative".
+                    cimdoc:packageTier "Normative";
+                    cimdoc:unitType cim:UnitSymbol.
 cim:IrregularIntervalSchedule a owl:Class;
                               rdfs:comment "The schedule has time points where the time between them varies."@en;
                               rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20470,7 +20503,8 @@ cim:KiloActivePower a rdfs:Datatype;
                     cimdoc:cimPackage "IEC61970.Base.Domain";
                     cimdoc:packageTier "Normative";
                     cimdoc:unitMultiplier cim:UnitMultiplier.k;
-                    cimdoc:unitSymbol cim:UnitSymbol.W.
+                    cimdoc:unitSymbol cim:UnitSymbol.W;
+                    cimdoc:unitType cim:UnitSymbol.
 cim:Length a rdfs:Datatype;
            rdfs:comment "Unit of length. It shall be a positive value or zero."@en;
            rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -20478,7 +20512,8 @@ cim:Length a rdfs:Datatype;
            owl:equivalentClass xsd:float;
            cimdoc:cimPackage "IEC61970.Base.Domain";
            cimdoc:packageTier "Normative";
-           cimdoc:unitSymbol cim:UnitSymbol.m.
+           cimdoc:unitSymbol cim:UnitSymbol.m;
+           cimdoc:unitType cim:UnitSymbol.
 cim:LevelVsVolumeCurve a owl:Class;
                        rdfs:comment "Relationship between reservoir volume and reservoir level. The volume is at the Y-axis and the reservoir level at the X-axis."@en;
                        rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -21106,7 +21141,8 @@ cim:Mass a rdfs:Datatype;
          cimdoc:cimPackage "IEC61970.Base.Domain";
          cimdoc:packageTier "Normative";
          cimdoc:unitMultiplier cim:UnitMultiplier.k;
-         cimdoc:unitSymbol cim:UnitSymbol.G.
+         cimdoc:unitSymbol cim:UnitSymbol.G;
+         cimdoc:unitType cim:UnitSymbol.
 cim:Measurement a owl:Class;
                 rdfs:comment "A Measurement represents any measured, calculated or non-measured non- calculated quantity. Any piece of equipment may contain Measurements, e.g. a substation may have temperature measurements and door open indications, a transformer may have oil temperature and tank pressure measurements, a bay may contain a number of power flow measurements and a Breaker may contain a switch status measurement. The PSR - Measurement association is intended to capture this use of Measurement and is included in the naming hierarchy based on EquipmentContainer. The naming hierarchy typically has Measurements as leaves, e.g. Substation- VoltageLevel-Bay-Switch-Measurement. Some Measurements represent quantities related to a particular sensor location in the network, e.g. a voltage transformer (VT) or potential transformer (PT) at a busbar or a current transformer (CT) at the bar between a breaker and an isolator. The sensing position is not captured in the PSR - Measurement association. Instead it is captured by the Measurement - Terminal association that is used to define the sensing location in the network topology. The location is defined by the connection of the Terminal to ConductingEquipment. If both a Terminal and PSR are associated, and the PSR is of type ConductingEquipment, the associated Terminal should belong to that ConductingEquipment instance. When the sensor location is needed both Measurement-PSR and Measurement- Terminal are used. The Measurement-Terminal association is never used alone."@en;
                 rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -21328,7 +21364,8 @@ cim:Minutes a rdfs:Datatype;
             cimdoc:cimPackage "IEC61970.Base.Domain";
             cimdoc:packageTier "Normative";
             cimdoc:unitMultiplier cim:UnitMultiplier.none;
-            cimdoc:unitSymbol cim:UnitSymbol.min.
+            cimdoc:unitSymbol cim:UnitSymbol.min;
+            cimdoc:unitType cim:UnitSymbol.
 cim:ModelAuthority a owl:Class;
                    rdfs:comment "A Modeling Authority is an entity responsible for supplying and maintaining the data defining a specific set of objects in a network model."@en;
                    rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -21490,7 +21527,8 @@ cim:Money a rdfs:Datatype;
           rdfs:label "Money"@en;
           owl:equivalentClass xsd:decimal;
           cimdoc:cimPackage "IEC61970.Base.Domain";
-          cimdoc:packageTier "Normative".
+          cimdoc:packageTier "Normative";
+          cimdoc:unitType cim:Currency.
 cim:MonthDay a rdfs:Datatype;
              rdfs:comment """MonthDay format as \"--mm-dd\", which conforms with XSD data type gMonthDay."""@en;
              rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -22779,7 +22817,8 @@ cim:PU a rdfs:Datatype;
        cimdoc:cimPackage "IEC61970.Base.Domain";
        cimdoc:packageTier "Normative";
        cimdoc:unitMultiplier cim:UnitMultiplier.none;
-       cimdoc:unitSymbol cim:UnitSymbol.none.
+       cimdoc:unitSymbol cim:UnitSymbol.none;
+       cimdoc:unitType cim:UnitSymbol.
 cim:PWRSteamSupply a owl:Class;
                    rdfs:comment "Pressurized water reactor used as a steam supply to a steam turbine."@en;
                    rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -22934,7 +22973,8 @@ cim:PerCent a rdfs:Datatype;
             cimdoc:cimPackage "IEC61970.Base.Domain";
             cimdoc:packageTier "Normative";
             cimdoc:unitMultiplier cim:UnitMultiplier.none;
-            cimdoc:unitSymbol cim:UnitSymbol.none.
+            cimdoc:unitSymbol cim:UnitSymbol.none;
+            cimdoc:unitType cim:UnitSymbol.
 cim:PerLengthDCLineParameter a owl:Class;
                              rdfs:comment "Common type for per-length electrical catalogues describing DC line parameters."@en;
                              rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -24242,7 +24282,8 @@ cim:Pressure a rdfs:Datatype;
              owl:equivalentClass xsd:float;
              cimdoc:cimPackage "IEC61970.Base.Domain";
              cimdoc:packageTier "Normative";
-             cimdoc:unitSymbol cim:UnitSymbol.Pa.
+             cimdoc:unitSymbol cim:UnitSymbol.Pa;
+             cimdoc:unitType cim:UnitSymbol.
 cim:PrimeMover a owl:Class;
                rdfs:comment "The machine used to develop mechanical energy used to drive a generator."@en;
                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27157,7 +27198,8 @@ cim:Reactance a rdfs:Datatype;
               owl:equivalentClass xsd:float;
               cimdoc:cimPackage "IEC61970.Base.Domain";
               cimdoc:packageTier "Normative";
-              cimdoc:unitSymbol cim:UnitSymbol.ohm.
+              cimdoc:unitSymbol cim:UnitSymbol.ohm;
+              cimdoc:unitType cim:UnitSymbol.
 cim:ReactancePerLength a rdfs:Datatype;
                        rdfs:comment "Reactance (imaginary part of impedance) per unit of length, at rated frequency."@en;
                        rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27166,7 +27208,8 @@ cim:ReactancePerLength a rdfs:Datatype;
                        cimdoc:cimPackage "IEC61970.Base.Domain";
                        cimdoc:packageTier "Normative";
                        cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                       cimdoc:unitSymbol cim:UnitSymbol.ohmPerm.
+                       cimdoc:unitSymbol cim:UnitSymbol.ohmPerm;
+                       cimdoc:unitType cim:UnitSymbol.
 cim:ReactiveCapabilityCurve a owl:Class;
                             rdfs:comment "Reactive power rating envelope versus the synchronous machine's active power, in both the generating and motoring modes. For each active power value there is a corresponding high and low reactive power limit value. Typically there will be a separate curve for each coolant condition, such as hydrogen pressure. The Y1 axis values represent reactive minimum and the Y2 axis values represent reactive maximum."@en;
                             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27211,7 +27254,8 @@ cim:ReactivePower a rdfs:Datatype;
                   owl:equivalentClass xsd:float;
                   cimdoc:cimPackage "IEC61970.Base.Domain";
                   cimdoc:packageTier "Normative";
-                  cimdoc:unitSymbol cim:UnitSymbol.VAr.
+                  cimdoc:unitSymbol cim:UnitSymbol.VAr;
+                  cimdoc:unitType cim:UnitSymbol.
 cim:RealEnergy a rdfs:Datatype;
                rdfs:comment "Real electrical energy."@en;
                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27219,7 +27263,8 @@ cim:RealEnergy a rdfs:Datatype;
                owl:equivalentClass xsd:float;
                cimdoc:cimPackage "IEC61970.Base.Domain";
                cimdoc:packageTier "Normative";
-               cimdoc:unitSymbol cim:UnitSymbol.Wh.
+               cimdoc:unitSymbol cim:UnitSymbol.Wh;
+               cimdoc:unitType cim:UnitSymbol.
 cim:RecloseSequence a owl:Class;
                     rdfs:comment "A reclose sequence (open and close) is defined for each possible reclosure of a breaker."@en;
                     rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27851,7 +27896,8 @@ cim:Resistance a rdfs:Datatype;
                owl:equivalentClass xsd:float;
                cimdoc:cimPackage "IEC61970.Base.Domain";
                cimdoc:packageTier "Normative";
-               cimdoc:unitSymbol cim:UnitSymbol.ohm.
+               cimdoc:unitSymbol cim:UnitSymbol.ohm;
+               cimdoc:unitType cim:UnitSymbol.
 cim:ResistancePerLength a rdfs:Datatype;
                         rdfs:comment "Resistance (real part of impedance) per unit of length."@en;
                         rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27860,7 +27906,8 @@ cim:ResistancePerLength a rdfs:Datatype;
                         cimdoc:cimPackage "IEC61970.Base.Domain";
                         cimdoc:packageTier "Normative";
                         cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                        cimdoc:unitSymbol cim:UnitSymbol.ohmPerm.
+                        cimdoc:unitSymbol cim:UnitSymbol.ohmPerm;
+                        cimdoc:unitType cim:UnitSymbol.
 cim:RotatingMachine a owl:Class;
                     rdfs:comment "A rotating machine which may be used as a generator or motor."@en;
                     rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -27955,7 +28002,8 @@ cim:RotationSpeed a rdfs:Datatype;
                   cimdoc:cimPackage "IEC61970.Base.Domain";
                   cimdoc:packageTier "Normative";
                   cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                  cimdoc:unitSymbol cim:UnitSymbol.Hz.
+                  cimdoc:unitSymbol cim:UnitSymbol.Hz;
+                  cimdoc:unitType cim:UnitSymbol.
 cim:RotorKind a owl:Class;
               rdfs:comment "Type of rotor on physical machine."@en;
               rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -28135,7 +28183,8 @@ cim:Seconds a rdfs:Datatype;
             cimdoc:cimPackage "IEC61970.Base.Domain";
             cimdoc:packageTier "Normative";
             cimdoc:unitMultiplier cim:UnitMultiplier.none;
-            cimdoc:unitSymbol cim:UnitSymbol.s.
+            cimdoc:unitSymbol cim:UnitSymbol.s;
+            cimdoc:unitType cim:UnitSymbol.
 cim:Sectionaliser a owl:Class;
                   rdfs:comment "Automatic switch that will lock open to isolate a faulted section. It may, or may not, have load breaking capability. Its primary purpose is to provide fault sectionalising at locations where the fault current is either too high, or too low, for proper coordination of fuses."@en;
                   rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -28489,7 +28538,8 @@ cim:Speed a rdfs:Datatype;
           cimdoc:cimPackage "IEC61970.Base.Domain";
           cimdoc:packageTier "Normative";
           cimdoc:unitMultiplier cim:UnitMultiplier.none;
-          cimdoc:unitSymbol cim:UnitSymbol.mPers.
+          cimdoc:unitSymbol cim:UnitSymbol.mPers;
+          cimdoc:unitType cim:UnitSymbol.
 cim:Stage a owl:Class;
           rdfs:comment "Stage of a remedial action scheme."@en;
           rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -28924,7 +28974,8 @@ cim:StringQuantity a rdfs:Datatype;
                    rdfs:label "StringQuantity"@en;
                    owl:equivalentClass xsd:string;
                    cimdoc:cimPackage "IEC61970.Base.Domain";
-                   cimdoc:packageTier "Normative".
+                   cimdoc:packageTier "Normative";
+                   cimdoc:unitType cim:UnitSymbol.
 cim:SubGeographicalRegion a owl:Class;
                           rdfs:comment "A subset of a geographical region of a power system network model."@en;
                           rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -29016,7 +29067,8 @@ cim:Susceptance a rdfs:Datatype;
                 owl:equivalentClass xsd:float;
                 cimdoc:cimPackage "IEC61970.Base.Domain";
                 cimdoc:packageTier "Normative";
-                cimdoc:unitSymbol cim:UnitSymbol.S.
+                cimdoc:unitSymbol cim:UnitSymbol.S;
+                cimdoc:unitType cim:UnitSymbol.
 cim:SusceptancePerLength a rdfs:Datatype;
                          rdfs:comment "Imaginary part of admittance per unit of length."@en;
                          rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -29025,7 +29077,8 @@ cim:SusceptancePerLength a rdfs:Datatype;
                          cimdoc:cimPackage "IEC61970.Base.Domain";
                          cimdoc:packageTier "Normative";
                          cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                         cimdoc:unitSymbol cim:UnitSymbol.SPerm.
+                         cimdoc:unitSymbol cim:UnitSymbol.SPerm;
+                         cimdoc:unitType cim:UnitSymbol.
 cim:SvInjection a owl:Class;
                 rdfs:comment "The SvInjection reports the calculated bus injection minus the sum of the terminal flows. The terminal flow is positive out from the bus (load sign convention) and bus injection has positive flow into the bus. SvInjection may have the remainder after state estimation or slack after power flow calculation."@en;
                 rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -30145,7 +30198,8 @@ cim:Temperature a rdfs:Datatype;
                 cimdoc:cimPackage "IEC61970.Base.Domain";
                 cimdoc:packageTier "Normative";
                 cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                cimdoc:unitSymbol cim:UnitSymbol.degC.
+                cimdoc:unitSymbol cim:UnitSymbol.degC;
+                cimdoc:unitType cim:UnitSymbol.
 cim:TemperatureDependentLimitPoint a owl:Class;
                                    rdfs:comment "A point on a table of limit verses temperature."@en;
                                    rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -32744,7 +32798,8 @@ cim:Voltage a rdfs:Datatype;
             owl:equivalentClass xsd:float;
             cimdoc:cimPackage "IEC61970.Base.Domain";
             cimdoc:packageTier "Normative";
-            cimdoc:unitSymbol cim:UnitSymbol.V.
+            cimdoc:unitSymbol cim:UnitSymbol.V;
+            cimdoc:unitType cim:UnitSymbol.
 cim:VoltageAdjusterDynamics a owl:Class;
                             rdfs:comment "Voltage adjuster function block whose behaviour is described by reference to a standard model or by definition of a user-defined model."@en;
                             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -32861,7 +32916,8 @@ cim:VoltagePerReactivePower a rdfs:Datatype;
                             owl:equivalentClass xsd:float;
                             cimdoc:cimPackage "IEC61970.Base.Domain";
                             cimdoc:packageTier "Normative";
-                            cimdoc:unitSymbol cim:UnitSymbol.VPerVAr.
+                            cimdoc:unitSymbol cim:UnitSymbol.VPerVAr;
+                            cimdoc:unitType cim:UnitSymbol.
 cim:Volume a rdfs:Datatype;
            rdfs:comment "Volume."@en;
            rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -32869,7 +32925,8 @@ cim:Volume a rdfs:Datatype;
            owl:equivalentClass xsd:float;
            cimdoc:cimPackage "IEC61970.Base.Domain";
            cimdoc:packageTier "Normative";
-           cimdoc:unitSymbol cim:UnitSymbol.m3.
+           cimdoc:unitSymbol cim:UnitSymbol.m3;
+           cimdoc:unitType cim:UnitSymbol.
 cim:VolumeFlowRate a rdfs:Datatype;
                    rdfs:comment "Volume per time."@en;
                    rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -32878,7 +32935,8 @@ cim:VolumeFlowRate a rdfs:Datatype;
                    cimdoc:cimPackage "IEC61970.Base.Domain";
                    cimdoc:packageTier "Normative";
                    cimdoc:unitMultiplier cim:UnitMultiplier.none;
-                   cimdoc:unitSymbol cim:UnitSymbol.m3Pers.
+                   cimdoc:unitSymbol cim:UnitSymbol.m3Pers;
+                   cimdoc:unitType cim:UnitSymbol.
 cim:VsCapabilityCurve a owl:Class;
                       rdfs:comment "The P-Q capability curve for a voltage source converter, with P on X-axis and Qmin and Qmax on Y1-axis and Y2-axis."@en;
                       rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -33074,7 +33132,8 @@ cim:WaterLevel a rdfs:Datatype;
                owl:equivalentClass xsd:float;
                cimdoc:cimPackage "IEC61970.Base.Domain";
                cimdoc:packageTier "Normative";
-               cimdoc:unitSymbol cim:UnitSymbol.m.
+               cimdoc:unitSymbol cim:UnitSymbol.m;
+               cimdoc:unitType cim:UnitSymbol.
 cim:WaveTrap a owl:Class;
              rdfs:comment "Line traps are devices that impede high frequency power line carrier signals yet present a negligible impedance at the main power frequency."@en;
              rdfs:isDefinedBy <https://cimbology.com/ontology/iec61970.ttl>;
@@ -34963,6 +35022,15 @@ cim:WireSpacingInfo a owl:Class;
 cimdoc:cimPackage a owl:AnnotationProperty;
                   rdfs:comment "Dot-separated IEC TC57 package path (e.g. IEC61970.Base.Wires)."@en;
                   rdfs:label "CIM Package"@en.
+cimdoc:cimVersion a owl:AnnotationProperty;
+                  rdfs:comment "Reflected IEC CIM version string from the dotTC57 model (e.g. IEC61970CIM17v40)."@en;
+                  rdfs:label "CIM Model Version"@en.
+cimdoc:cimVersionDate a owl:AnnotationProperty;
+                      rdfs:comment "Reflected IEC CIM version date from the dotTC57 model (YYYY-MM-DD)."@en;
+                      rdfs:label "CIM Model Version Date"@en.
+cimdoc:constantValue a owl:AnnotationProperty;
+                     rdfs:comment "Reflected static readonly constant value defined on a CIM metadata attribute."@en;
+                     rdfs:label "CIM Constant Value"@en.
 cimdoc:enumCode a owl:AnnotationProperty;
                 rdfs:comment "Integer enumeration value defined in IEC CIM / dotTC57."@en;
                 rdfs:label "CIM Enumeration Code"@en.
@@ -34975,9 +35043,14 @@ cimdoc:unitMultiplier a owl:AnnotationProperty;
 cimdoc:unitSymbol a owl:AnnotationProperty;
                   rdfs:comment "Fixed IEC CIM UnitSymbol individual associated with a CIM quantity datatype."@en;
                   rdfs:label "CIM Unit Symbol"@en.
+cimdoc:unitType a owl:AnnotationProperty;
+                rdfs:comment "CIM enumeration class specifying the unit domain of a quantity datatype (e.g. cim:UnitSymbol or cim:Currency)."@en;
+                rdfs:label "CIM Unit Type"@en.
 <https://cimbology.com/ontology/iec61970.ttl> dcterms:description "OWL 2 / RDF-compatible ontology for IEC 61970 generated from dotTC57 (IEC TC57 CIM100). Preserves canonical http://iec.ch/TC57/CIM100# term IRIs."@en;
                                               dcterms:license <https://opensource.org/licenses/MIT>;
                                               dcterms:source <https://github.com/s-o-w/dotTC57>;
                                               a owl:Ontology;
                                               rdfs:label "IEC 61970 CIM100 Ontology (dotTC57)"@en;
-                                              owl:versionInfo "1.0.0+git.b72346e".
+                                              owl:versionInfo "1.1.0+git.87e9201";
+                                              cimdoc:cimVersion "IEC61970CIM17v40";
+                                              cimdoc:cimVersionDate "2020-08-24"^^xsd:date.

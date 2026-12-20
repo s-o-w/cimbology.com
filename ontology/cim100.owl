@@ -7,6 +7,6 @@
     <rdfs:label xml:lang="en">IEC TC57 CIM100 Full Ontology (dotTC57)</rdfs:label>
     <owl:imports rdf:resource="https://cimbology.com/ontology/iec61968.ttl" />
     <owl:imports rdf:resource="https://cimbology.com/ontology/iec61970.ttl" />
-    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0+git.b72346e</owl:versionInfo>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.1.0+git.87e9201</owl:versionInfo>
   </owl:Ontology>
 </rdf:RDF>

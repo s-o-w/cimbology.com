@@ -13,4 +13,4 @@
                                             rdfs:label "IEC TC57 CIM100 Full Ontology (dotTC57)"@en;
                                             owl:imports <https://cimbology.com/ontology/iec61970.ttl>,
                                                         <https://cimbology.com/ontology/iec61968.ttl>;
-                                            owl:versionInfo "1.0.0+git.b72346e".
+                                            owl:versionInfo "1.1.0+git.87e9201".

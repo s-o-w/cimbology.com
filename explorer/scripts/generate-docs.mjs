@@ -435,6 +435,9 @@ cim:${escHtml(t.name)} a owl:Class${escHtml(baseSub)} .</code></pre>
     }
   } else {
     // PrimitiveDatatype or QuantityDatatype
+    const unitDomainLink = t.unitType && cimTypeHref(t.unitType)
+      ? `[\`cim:${t.unitType}\`](${cimTypeHref(t.unitType)})`
+      : '*None*';
     const unitLink = t.unitSymbol
       ? `[\`cim:UnitSymbol.${t.unitSymbol}\`](${cimTypeHref('UnitSymbol')})`
       : '*None (variable or dimensionless)*';
@@ -448,6 +451,7 @@ cim:${escHtml(t.name)} a owl:Class${escHtml(baseSub)} .</code></pre>
 |---|---|
 | **RDF Type** | \`rdfs:Datatype\` |
 | **Equivalent XSD Type** | \`${t.equivalentXsd}\` |
+| **Unit Domain** | ${unitDomainLink} |
 | **Fixed Unit Symbol** | ${unitLink} |
 | **Fixed Unit Multiplier** | ${multLink} |
 

@@ -9573,13 +9573,15 @@ cim:IEC61968CIMVersion.date a owl:DatatypeProperty;
                             rdfs:domain cim:IEC61968CIMVersion;
                             rdfs:isDefinedBy <https://cimbology.com/ontology/iec61968.ttl>;
                             rdfs:label "date"@en;
-                            rdfs:range xsd:dateTime.
+                            rdfs:range xsd:dateTime;
+                            cimdoc:constantValue "2022-07-04".
 cim:IEC61968CIMVersion.version a owl:DatatypeProperty;
                                rdfs:comment "(const=IEC61968CIM13v09) Form is IEC61968CIMXXvYY[a-z] where XX is the major CIM package version and the YY is the minor version. For example IEC61968CIM10v17a. The letter on the version number indicates the changes are due to National Committee comments."@en;
                                rdfs:domain cim:IEC61968CIMVersion;
                                rdfs:isDefinedBy <https://cimbology.com/ontology/iec61968.ttl>;
                                rdfs:label "version"@en;
-                               rdfs:range xsd:string.
+                               rdfs:range xsd:string;
+                               cimdoc:constantValue "IEC61968CIM13v13b".
 cim:IECStandard a owl:Class;
                 rdfs:comment "Standard published by IEC (International Electrotechnical Commission)."@en;
                 rdfs:isDefinedBy <https://cimbology.com/ontology/iec61968.ttl>;
@@ -23918,6 +23920,15 @@ cim:ZoneKind.weatherZone a owl:NamedIndividual,
 cimdoc:cimPackage a owl:AnnotationProperty;
                   rdfs:comment "Dot-separated IEC TC57 package path (e.g. IEC61970.Base.Wires)."@en;
                   rdfs:label "CIM Package"@en.
+cimdoc:cimVersion a owl:AnnotationProperty;
+                  rdfs:comment "Reflected IEC CIM version string from the dotTC57 model (e.g. IEC61970CIM17v40)."@en;
+                  rdfs:label "CIM Model Version"@en.
+cimdoc:cimVersionDate a owl:AnnotationProperty;
+                      rdfs:comment "Reflected IEC CIM version date from the dotTC57 model (YYYY-MM-DD)."@en;
+                      rdfs:label "CIM Model Version Date"@en.
+cimdoc:constantValue a owl:AnnotationProperty;
+                     rdfs:comment "Reflected static readonly constant value defined on a CIM metadata attribute."@en;
+                     rdfs:label "CIM Constant Value"@en.
 cimdoc:enumCode a owl:AnnotationProperty;
                 rdfs:comment "Integer enumeration value defined in IEC CIM / dotTC57."@en;
                 rdfs:label "CIM Enumeration Code"@en.
@@ -23930,10 +23941,15 @@ cimdoc:unitMultiplier a owl:AnnotationProperty;
 cimdoc:unitSymbol a owl:AnnotationProperty;
                   rdfs:comment "Fixed IEC CIM UnitSymbol individual associated with a CIM quantity datatype."@en;
                   rdfs:label "CIM Unit Symbol"@en.
+cimdoc:unitType a owl:AnnotationProperty;
+                rdfs:comment "CIM enumeration class specifying the unit domain of a quantity datatype (e.g. cim:UnitSymbol or cim:Currency)."@en;
+                rdfs:label "CIM Unit Type"@en.
 <https://cimbology.com/ontology/iec61968.ttl> dcterms:description "OWL 2 / RDF-compatible ontology for IEC 61968 generated from dotTC57 (IEC TC57 CIM100). Preserves canonical http://iec.ch/TC57/CIM100# term IRIs."@en;
                                               dcterms:license <https://opensource.org/licenses/MIT>;
                                               dcterms:source <https://github.com/s-o-w/dotTC57>;
                                               a owl:Ontology;
                                               rdfs:label "IEC 61968 CIM100 Ontology (dotTC57)"@en;
                                               owl:imports <https://cimbology.com/ontology/iec61970.ttl>;
-                                              owl:versionInfo "1.0.0+git.b72346e".
+                                              owl:versionInfo "1.1.0+git.87e9201";
+                                              cimdoc:cimVersion "IEC61968CIM13v13b";
+                                              cimdoc:cimVersionDate "2022-07-04"^^xsd:date.

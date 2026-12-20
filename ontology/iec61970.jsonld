@@ -11420,6 +11420,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.W"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -11462,6 +11467,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.WPers"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -11610,6 +11620,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.WPerA"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -11653,6 +11668,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.WPers"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -11695,6 +11715,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.S"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -12969,6 +12994,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.deg"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -13016,6 +13046,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.rad"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -13196,6 +13231,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.VA"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -13471,6 +13511,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.m2"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -19192,6 +19237,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.F"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -19239,6 +19289,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.FPerm"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -19709,6 +19764,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.none"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -20877,6 +20937,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.S"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -20924,6 +20989,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.SPerm"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -22586,6 +22656,11 @@
       {
         "@value": "Normative"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#Currency"
+      }
     ]
   },
   {
@@ -22623,6 +22698,11 @@
     "https://cimbology.com/ontology/cimdoc#packageTier": [
       {
         "@value": "Normative"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#Currency"
       }
     ]
   },
@@ -22662,6 +22742,11 @@
       {
         "@value": "Normative"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#Currency"
+      }
     ]
   },
   {
@@ -22699,6 +22784,11 @@
     "https://cimbology.com/ontology/cimdoc#packageTier": [
       {
         "@value": "Normative"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#Currency"
       }
     ]
   },
@@ -28441,6 +28531,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.A"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -31603,6 +31698,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.onePerHz"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -32330,6 +32430,11 @@
     "https://cimbology.com/ontology/cimdoc#packageTier": [
       {
         "@value": "Normative"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -35314,6 +35419,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.m"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -35770,6 +35880,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.kgPerJ"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -76594,6 +76709,11 @@
       {
         "@value": "Normative"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -78165,6 +78285,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.Hz"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -113276,6 +113401,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.J"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -113498,6 +113628,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.h"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -116716,6 +116851,11 @@
       {
         "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#constantValue": [
+      {
+        "@value": "2020-08-24"
+      }
     ]
   },
   {
@@ -116748,6 +116888,11 @@
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#constantValue": [
+      {
+        "@value": "IEC61970CIM17v40"
       }
     ]
   },
@@ -117962,6 +118107,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.ohm"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -118218,6 +118368,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.H"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -118265,6 +118420,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.HPerm"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -118786,6 +118946,11 @@
       {
         "@value": "Normative"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -119124,6 +119289,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.W"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -119166,6 +119336,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.m"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -122592,6 +122767,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.G"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -123807,6 +123987,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.min"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -124691,6 +124876,11 @@
     "https://cimbology.com/ontology/cimdoc#packageTier": [
       {
         "@value": "Normative"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#Currency"
       }
     ]
   },
@@ -131715,6 +131905,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.none"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -132564,6 +132759,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.none"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -139286,6 +139486,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.Pa"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -155232,6 +155437,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.ohm"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -155279,6 +155489,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.ohmPerm"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -155526,6 +155741,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.VAr"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -155568,6 +155788,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.Wh"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -158839,6 +159064,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.ohm"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -158886,6 +159116,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.ohmPerm"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -159406,6 +159641,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.Hz"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -160355,6 +160595,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.s"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -162184,6 +162429,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.mPers"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -164535,6 +164785,11 @@
       {
         "@value": "Normative"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -165037,6 +165292,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.S"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -165084,6 +165344,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.SPerm"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -171101,6 +171366,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.degC"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -183955,6 +184225,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.V"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -184594,6 +184869,11 @@
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.VPerVAr"
       }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
+      }
     ]
   },
   {
@@ -184636,6 +184916,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.m3"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -184684,6 +184969,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.m3Pers"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -185674,6 +185964,11 @@
     "https://cimbology.com/ontology/cimdoc#unitSymbol": [
       {
         "@id": "http://iec.ch/TC57/CIM100#UnitSymbol.m"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#unitType": [
+      {
+        "@id": "http://iec.ch/TC57/CIM100#UnitSymbol"
       }
     ]
   },
@@ -195724,6 +196019,60 @@
     ]
   },
   {
+    "@id": "https://cimbology.com/ontology/cimdoc#cimVersion",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reflected IEC CIM version string from the dotTC57 model (e.g. IEC61970CIM17v40).",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Model Version",
+        "@language": "en"
+      }
+    ]
+  },
+  {
+    "@id": "https://cimbology.com/ontology/cimdoc#cimVersionDate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reflected IEC CIM version date from the dotTC57 model (YYYY-MM-DD).",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Model Version Date",
+        "@language": "en"
+      }
+    ]
+  },
+  {
+    "@id": "https://cimbology.com/ontology/cimdoc#constantValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reflected static readonly constant value defined on a CIM metadata attribute.",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Constant Value",
+        "@language": "en"
+      }
+    ]
+  },
+  {
     "@id": "https://cimbology.com/ontology/cimdoc#enumCode",
     "@type": [
       "http://www.w3.org/2002/07/owl#AnnotationProperty"
@@ -195796,6 +196145,24 @@
     ]
   },
   {
+    "@id": "https://cimbology.com/ontology/cimdoc#unitType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "CIM enumeration class specifying the unit domain of a quantity datatype (e.g. cim:UnitSymbol or cim:Currency).",
+        "@language": "en"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CIM Unit Type",
+        "@language": "en"
+      }
+    ]
+  },
+  {
     "@id": "https://cimbology.com/ontology/iec61970.ttl",
     "@type": [
       "http://www.w3.org/2002/07/owl#Ontology"
@@ -195824,7 +196191,18 @@
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.0.0\u002Bgit.b72346e"
+        "@value": "1.1.0\u002Bgit.87e9201"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#cimVersion": [
+      {
+        "@value": "IEC61970CIM17v40"
+      }
+    ],
+    "https://cimbology.com/ontology/cimdoc#cimVersionDate": [
+      {
+        "@value": "2020-08-24",
+        "@type": "http://www.w3.org/2001/XMLSchema#date"
       }
     ]
   }
